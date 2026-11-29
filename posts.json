@@ -1,5 +1,13 @@
 [
   {
+    "numero": "021",
+    "titulo": "La matriz que aprendía de un vistazo",
+    "slug": "la-matriz-que-aprendia-de-un-vistazo",
+    "ruta": "posts/021-la-matriz-que-aprendia-de-un-vistazo/",
+    "miniatura": "posts/021-la-matriz-que-aprendia-de-un-vistazo/miniatura.png",
+    "fecha": "2026-11-29"
+  },
+  {
     "numero": "020",
     "titulo": "La hoja de aserción",
     "slug": "la-hoja-de-asercion",
