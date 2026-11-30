@@ -1,5 +1,13 @@
 [
   {
+    "numero": "022",
+    "titulo": "El comprador del EDSAC",
+    "slug": "el-comprador-del-edsac",
+    "ruta": "posts/022-el-comprador-del-edsac/",
+    "miniatura": "posts/022-el-comprador-del-edsac/miniatura.png",
+    "fecha": "2026-11-30"
+  },
+  {
     "numero": "021",
     "titulo": "La matriz que aprendía de un vistazo",
     "slug": "la-matriz-que-aprendia-de-un-vistazo",
