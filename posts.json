@@ -1,5 +1,13 @@
 [
   {
+    "numero": "023",
+    "titulo": "Leer en rueda",
+    "slug": "leer-en-rueda",
+    "ruta": "posts/023-leer-en-rueda/",
+    "miniatura": "posts/023-leer-en-rueda/miniatura.png",
+    "fecha": "2026-12-01"
+  },
+  {
     "numero": "022",
     "titulo": "El comprador del EDSAC",
     "slug": "el-comprador-del-edsac",
