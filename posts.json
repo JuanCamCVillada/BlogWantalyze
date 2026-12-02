@@ -1,5 +1,13 @@
 [
   {
+    "numero": "024",
+    "titulo": "Ochocientas cincuenta palabras",
+    "slug": "ochocientas-cincuenta-palabras",
+    "ruta": "posts/024-ochocientas-cincuenta-palabras/",
+    "miniatura": "posts/024-ochocientas-cincuenta-palabras/miniatura.png",
+    "fecha": "2026-12-02"
+  },
+  {
     "numero": "023",
     "titulo": "Leer en rueda",
     "slug": "leer-en-rueda",
