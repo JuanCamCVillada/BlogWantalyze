@@ -1,5 +1,13 @@
 [
   {
+    "numero": "025",
+    "titulo": "El eslabón que une",
+    "slug": "el-eslabon-que-une",
+    "ruta": "posts/025-el-eslabon-que-une/",
+    "miniatura": "posts/025-el-eslabon-que-une/miniatura.png",
+    "fecha": "2026-12-03"
+  },
+  {
     "numero": "024",
     "titulo": "Ochocientas cincuenta palabras",
     "slug": "ochocientas-cincuenta-palabras",
