@@ -1,5 +1,13 @@
 [
   {
+    "numero": "026",
+    "titulo": "Traducir con tres editores",
+    "slug": "traducir-con-tres-editores",
+    "ruta": "posts/026-traducir-con-tres-editores/",
+    "miniatura": "posts/026-traducir-con-tres-editores/miniatura.png",
+    "fecha": "2026-12-04"
+  },
+  {
     "numero": "025",
     "titulo": "El eslabón que une",
     "slug": "el-eslabon-que-une",
