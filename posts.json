@@ -1,5 +1,13 @@
 [
   {
+    "numero": "027",
+    "titulo": "Puntos de acción",
+    "slug": "puntos-de-accion",
+    "ruta": "posts/027-puntos-de-accion/",
+    "miniatura": "posts/027-puntos-de-accion/miniatura.png",
+    "fecha": "2026-12-05"
+  },
+  {
     "numero": "026",
     "titulo": "Traducir con tres editores",
     "slug": "traducir-con-tres-editores",
