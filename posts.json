@@ -1,5 +1,13 @@
 [
   {
+    "numero": "028",
+    "titulo": "Diseñar por desajustes",
+    "slug": "disenar-por-desajustes",
+    "ruta": "posts/028-disenar-por-desajustes/",
+    "miniatura": "posts/028-disenar-por-desajustes/miniatura.png",
+    "fecha": "2026-12-06"
+  },
+  {
     "numero": "027",
     "titulo": "Puntos de acción",
     "slug": "puntos-de-accion",
