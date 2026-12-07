@@ -1,5 +1,13 @@
 [
   {
+    "numero": "029",
+    "titulo": "Aprender a aprender",
+    "slug": "aprender-a-aprender",
+    "ruta": "posts/029-aprender-a-aprender/",
+    "miniatura": "posts/029-aprender-a-aprender/miniatura.png",
+    "fecha": "2026-12-07"
+  },
+  {
     "numero": "028",
     "titulo": "Diseñar por desajustes",
     "slug": "disenar-por-desajustes",
