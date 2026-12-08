@@ -1,5 +1,13 @@
 [
   {
+    "numero": "030",
+    "titulo": "La moneda que adivina",
+    "slug": "la-moneda-que-adivina",
+    "ruta": "posts/030-la-moneda-que-adivina/",
+    "miniatura": "posts/030-la-moneda-que-adivina/miniatura.png",
+    "fecha": "2026-12-08"
+  },
+  {
     "numero": "029",
     "titulo": "Aprender a aprender",
     "slug": "aprender-a-aprender",
