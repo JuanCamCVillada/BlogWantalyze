@@ -1,5 +1,13 @@
 [
   {
+    "numero": "031",
+    "titulo": "Texto que se estira",
+    "slug": "texto-que-se-estira",
+    "ruta": "posts/031-texto-que-se-estira/",
+    "miniatura": "posts/031-texto-que-se-estira/miniatura.png",
+    "fecha": "2026-12-09"
+  },
+  {
     "numero": "030",
     "titulo": "La moneda que adivina",
     "slug": "la-moneda-que-adivina",
