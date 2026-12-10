@@ -1,5 +1,13 @@
 [
   {
+    "numero": "032",
+    "titulo": "La retícula que se deforma",
+    "slug": "la-reticula-que-se-deforma",
+    "ruta": "posts/032-la-reticula-que-se-deforma/",
+    "miniatura": "posts/032-la-reticula-que-se-deforma/miniatura.png",
+    "fecha": "2026-12-10"
+  },
+  {
     "numero": "031",
     "titulo": "Texto que se estira",
     "slug": "texto-que-se-estira",
