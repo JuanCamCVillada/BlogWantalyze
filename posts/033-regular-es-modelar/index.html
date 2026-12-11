@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Regular es modelar: el teorema del buen regulador · Wantalyze</title>
+<meta name="description" content="El teorema del buen regulador de Conant y Ashby (1970): por qué todo control eficaz necesita un modelo del sistema y qué enseña hoy a quien diseña IA.">
+<meta property="og:title" content="Regular es modelar: el teorema del buen regulador">
+<meta property="og:description" content="El teorema del buen regulador de Conant y Ashby (1970): por qué todo control eficaz necesita un modelo del sistema y qué enseña hoy a quien diseña IA.">
+<meta property="og:image" content="miniatura.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&family=Instrument+Serif:ital@1&family=JetBrains+Mono&display=swap">
+<style>:root{--p:#F9FEFD;--l:#E5E7EB;--i:#111827;--d:#00569E;--s:#00B5F8;--g:#62CFFE;--m:#E0F1FF;--e:cubic-bezier(.2,.8,.2,1);--sans:-apple-system,BlinkMacSystemFont,Inter,system-ui,sans-serif;--mono:ui-monospace,"JetBrains Mono",Menlo,monospace;--serif:"Instrument Serif",Georgia,serif}*{box-sizing:border-box}body{margin:0;background:var(--p);color:var(--i);font:17px/1.6 var(--sans)}a{color:var(--d)}.lb{font:500 11px/1.3 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--d)}em{font-family:var(--serif);font-weight:400;color:var(--d)}nav{position:sticky;top:0;z-index:9;background:var(--p);border-bottom:1px solid var(--i);display:flex;justify-content:space-between;padding:10px 24px}.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--s);margin-right:6px}.w{max-width:1080px;margin:0 auto;padding:0 24px}.hero{background:linear-gradient(var(--p),var(--m))}.hero .w{display:grid;grid-template-columns:1fr 1fr;gap:40px;padding:56px 24px;align-items:center}h1{font-weight:900;font-size:clamp(42px,7vw,80px);line-height:.95;letter-spacing:-.035em;margin:14px 0 22px}.fi{border-top:1.5px solid var(--i);padding-top:10px;font:13px/1.6 var(--mono)}.pl{margin:0;border:1.5px solid var(--i);box-shadow:6px 6px 0 var(--d);background:var(--p) repeating-linear-gradient(0deg,rgba(0,86,158,.1) 0 1px,transparent 1px 64px),repeating-linear-gradient(90deg,rgba(0,86,158,.1) 0 1px,transparent 1px 64px)}.pl svg{display:block;width:100%;height:auto}section{padding:56px 0;border-top:1px solid var(--l)}.c{display:grid;grid-template-columns:180px 1fr;gap:40px}.pr{max-width:68ch}h2{font-size:clamp(26px,4vw,36px);letter-spacing:-.02em;margin:0 0 20px}.core{background:var(--m);border:1.5px solid var(--i);padding:28px 32px;font-size:clamp(20px,2.6vw,25px);line-height:1.35}.win{border:2px solid var(--i);box-shadow:6px 6px 0 var(--d);transition:transform .2s var(--e),box-shadow .2s var(--e)}.win:hover{transform:translate(-2px,-2px);box-shadow:8px 8px 0 var(--d)}.bar{display:flex;gap:8px;align-items:center;height:28px;padding:0 8px;border-bottom:2px solid var(--i);font:12px var(--mono);text-transform:uppercase}.bar i{flex:1;height:12px;background:repeating-linear-gradient(var(--i) 0 2px,transparent 2px 4px)}.bd{padding:20px}.inv .bd{background:var(--i);color:var(--p)}.duo,.fl{display:grid;gap:24px}.duo{grid-template-columns:1fr 1fr}.fl{grid-template-columns:repeat(3,1fr)}.fl>div{border:1.5px solid var(--i);padding:22px}.n{font:900 52px/1 var(--sans);color:var(--m);-webkit-text-stroke:1.5px var(--d)}.log{font:14px/1.7 var(--mono)}footer{background:var(--i);color:var(--p);padding:40px 0;font:500 12px var(--mono);letter-spacing:.12em;text-transform:uppercase}footer b{color:var(--s)}@keyframes up{from{opacity:0;transform:translateY(16px)}}@keyframes dr{to{stroke-dashoffset:0}}@keyframes fd{from{opacity:0}}@keyframes pu{50%{transform:scale(1.7);opacity:.45}}.hero .lb,h1,.fi{animation:up .8s var(--e) both}h1{animation-delay:.12s}.fi{animation-delay:.24s}.pl{animation:fd .6s .2s both}.pl svg :is(path,line,circle,rect,polyline,ellipse):not([stroke-dasharray]){stroke-dasharray:1200;stroke-dashoffset:1200;animation:dr 2.6s .3s var(--e) forwards}.pl svg text{animation:fd .6s 1.6s both}.sp,.dot{transform-box:fill-box;transform-origin:center;animation:pu 2.4s 2.8s ease-in-out infinite}.dot{animation-delay:0s}@supports(animation-timeline:view()){section>.w{animation:up linear both;animation-timeline:view();animation-range:entry 0% entry 40%}.g :is(line,path){stroke-dasharray:400;stroke-dashoffset:400;animation:dr linear both;animation-timeline:view();animation-range:entry 10% cover 40%}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}@media(max-width:820px){.hero .w,.duo,.c,.fl{grid-template-columns:1fr}}.dek{font-size:20px;line-height:1.45;max-width:34ch;margin:0 0 20px}.ar{max-width:760px}.ar p{max-width:68ch}.ar h2{margin-top:48px}.ar h3{font-size:20px;margin:28px 0 8px}.pull{margin:40px 0;padding:24px 28px;background:var(--m);border:1.5px solid var(--i);font-size:clamp(20px,2.6vw,25px);line-height:1.35}.tldr{margin:0 0 40px;padding:20px 24px;border-left:3px solid var(--d);background:var(--m);font-size:18px}.faq{margin-top:56px;border-top:1.5px solid var(--i);padding-top:8px}</style>
+</head>
+<body>
+<nav><span class="lb">WANTALYZE // LAB NOTES</span><span class="lb"><b class="dot"></b>BLOG · 06.15°N 75.37°W</span></nav>
+<header class="hero"><div class="w">
+<div>
+<p class="lb">[ LAB NOTES ] // cibernética y sistemas</p>
+<h1>Regular es <em>modelar</em></h1>
+<p class="dek">En 1970, dos cibernéticos demostraron que controlar bien algo exige llevar dentro una imagen de ello. Medio siglo después, la idea sirve para juzgar a los asistentes de IA.</p>
+</div>
+<figure class="pl"><svg role="img" aria-label="Diagrama del teorema del buen regulador: perturbaciones D actúan sobre un sistema S; un regulador R recibe la misma información y ambos producen un resultado Z de variación mínima. Abajo, cuatro estados del sistema se agrupan en dos estados del regulador, una correspondencia de muchos a uno." viewBox="0 0 480 360" xmlns="http://www.w3.org/2000/svg" fill="none" font-family="ui-monospace,JetBrains Mono,Menlo,monospace" font-size="10">
+<rect x="24" y="40" width="84" height="44" stroke="#111827" stroke-width="1.5"/>
+<text x="34" y="66" fill="#111827">D · PERTURB.</text>
+<rect x="196" y="40" width="84" height="44" stroke="#111827" stroke-width="1.5"/>
+<text x="206" y="66" fill="#111827">S · SISTEMA</text>
+<rect x="196" y="150" width="84" height="44" stroke="#00569E" stroke-width="2"/>
+<text x="204" y="176" fill="#00569E">R · REGULADOR</text>
+<rect x="372" y="95" width="84" height="44" stroke="#111827" stroke-width="1.5"/>
+<text x="382" y="121" fill="#111827">Z · RESULTADO</text>
+<line x1="108" y1="62" x2="192" y2="62" stroke="#111827" stroke-width="1.5"/>
+<polyline points="186,57 194,62 186,67" stroke="#111827" stroke-width="1.5"/>
+<path d="M66 84 V172 H192" stroke="#00569E" stroke-width="1.5"/>
+<polyline points="186,167 194,172 186,177" stroke="#00569E" stroke-width="1.5"/>
+<path d="M280 62 H330 V110 H368" stroke="#111827" stroke-width="1.5"/>
+<path d="M280 172 H330 V124 H368" stroke="#00569E" stroke-width="1.5"/>
+<polyline points="362,105 370,110 362,115" stroke="#111827" stroke-width="1.5"/>
+<polyline points="362,119 370,124 362,129" stroke="#00569E" stroke-width="1.5"/>
+<line x1="372" y1="80" x2="456" y2="80" stroke="#00569E" stroke-width="1"/>
+<line x1="372" y1="74" x2="372" y2="86" stroke="#00569E" stroke-width="1"/>
+<line x1="456" y1="74" x2="456" y2="86" stroke="#00569E" stroke-width="1"/>
+<text x="380" y="70" fill="#00569E">H(Z) MÍNIMA</text>
+<circle cx="90" cy="250" r="6" stroke="#111827" stroke-width="1.5"/>
+<circle cx="90" cy="276" r="6" stroke="#111827" stroke-width="1.5"/>
+<circle cx="90" cy="302" r="6" stroke="#111827" stroke-width="1.5"/>
+<circle cx="90" cy="328" r="6" stroke="#111827" stroke-width="1.5"/>
+<circle cx="330" cy="263" r="7" stroke="#00569E" stroke-width="2"/>
+<circle cx="330" cy="315" r="7" stroke="#00569E" stroke-width="2"/>
+<line x1="96" y1="250" x2="323" y2="262" stroke="#00569E" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="96" y1="276" x2="323" y2="264" stroke="#00569E" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="96" y1="302" x2="323" y2="314" stroke="#00569E" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="96" y1="328" x2="323" y2="316" stroke="#00569E" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="40" y="232" fill="#111827">ESTADOS DE S</text>
+<text x="300" y="242" fill="#00569E">ESTADOS DE R</text>
+<text x="170" y="346" fill="#00569E">h : S a R, MUCHOS A UNO</text>
+<circle class="sp" cx="238" cy="150" r="4" fill="#00B5F8"/>
+<text x="372" y="346" fill="#111827" font-size="8">ESQUEMA ILUSTRATIVO</text>
+</svg></figure>
+</div></header>
+<section><div class="w ar">
+<p class="tldr"><strong>En esta nota:</strong> El teorema del buen regulador fue publicado en 1970 por Roger C. Conant y W. Ross Ashby en el International Journal of Systems Science. Sostiene que el regulador óptimo y más simple de un sistema se comporta como un modelo de ese sistema: responde siempre igual ante el mismo estado. Hoy ofrece una vara clara para evaluar si un asistente de IA entiende el entorno que atiende o solo acierta por suerte.</p>
+
+<h2>Nueve páginas en el primer <em>volumen</em></h2>
+<p>En 1970 nacía el International Journal of Systems Science, y en el número 2 de su primer volumen apareció un artículo de nueve páginas con un título que sonaba a sentencia: «Every good regulator of a system must be a model of that system». Lo firmaban Roger C. Conant y W. Ross Ashby.</p>
+<p>Ashby era un psiquiatra inglés que se había vuelto una de las figuras centrales de la cibernética. A finales de los años cuarenta construyó el homeostato, una máquina que buscaba su propio equilibrio, y en 1956 publicó An Introduction to Cybernetics, donde formuló la ley de la variedad requerida: solo la variedad puede absorber variedad. El artículo con Conant fue una de sus últimas contribuciones; murió en 1972.</p>
+<p>El planteamiento es deliberadamente austero. Hay perturbaciones que golpean un sistema, un regulador que actúa y un resultado. Regular bien significa que ese resultado varíe lo menos posible, y los autores lo miden con la entropía de Shannon. Con esas piezas muestran que, entre todos los reguladores óptimos, el más simple responde de forma determinista al estado del sistema: el mismo estado produce siempre la misma acción.</p>
+<p>A esa correspondencia la llamaron modelo. La conclusión que destacaron fue que modelar no es un lujo del diseñador, sino una condición para regular bien. En control apareció poco después una idea hermana, el principio del modelo interno de Francis y Wonham (1976).</p>
+<p>El texto también tuvo lectores críticos. John Baez en 2016 y, más tarde, Virgo, Biehl, Baltieri y Capucci en 2025 señalaron que la prueba demuestra algo más modesto que el título: no que todo buen regulador sea un modelo, sino que los óptimos que no son innecesariamente complejos se comportan como uno. Y «modelo» significa allí un mapeo coherente, no una simulación detallada del mundo.</p>
+
+<h2>Lo que muestra la <em>lámina</em></h2>
+<p>Arriba, el esquema clásico del artículo: perturbaciones (D), sistema (S), regulador (R) y resultado (Z), con la cota que marca el objetivo de una entropía mínima en Z. Abajo, la parte que suele olvidarse: cuatro estados distintos del sistema se agrupan en solo dos estados del regulador. Un buen modelo no copia todo; agrupa lo que puede tratarse igual y separa lo que exige respuestas distintas. El esquema es ilustrativo y no reproduce las figuras del artículo original.</p>
+
+<p class="pull">Un regulador que acierta sin complicarse responde igual ante el mismo estado del mundo. Si responde distinto, o le sobra ruido o le falta una distinción.</p>
+
+<h2>El puente con la <em>IA</em></h2>
+<p>Un asistente basado en modelos de lenguaje también regula: atiende conversaciones, toma decisiones y busca resultados estables para un negocio o un usuario. Pero su modelo del entorno no es una tabla visible, sino algo disuelto en instrucciones, ejemplos y parámetros.</p>
+<p>La lectura de Conant y Ashby ofrece una forma de mirarlo desde fuera. Si se describen los estados relevantes del entorno y se observa qué hace el asistente en cada uno, se puede preguntar si su conducta es función de esos estados. La investigación reciente sobre consistencia de agentes de IA mide algo parecido al repetir tareas y comparar las acciones resultantes. La inconsistencia, vista con estos lentes, no es solo un defecto: es una pista sobre una distinción que el sistema no está viendo o que el diseñador no ha nombrado.</p>
+
+<h2>¿Qué es el teorema del buen regulador de Conant y Ashby?</h2>
+<p>Es un resultado de la cibernética publicado en 1970 por Roger C. Conant y W. Ross Ashby. Afirma que, entre los reguladores que logran la menor variación posible en el resultado, el más simple se comporta como una imagen del sistema regulado: a cada estado del sistema le corresponde siempre la misma respuesta.</p>
+<p>Suele resumirse con la frase del título, «todo buen regulador de un sistema debe ser un modelo de ese sistema». Lecturas posteriores precisan que la prueba es más acotada que esa frase, pero la intuición central se mantiene y se conecta con el principio del modelo interno de la teoría de control.</p>
+
+<h2>¿Cómo saber si un asistente de IA entiende el negocio que atiende?</h2>
+<p>Una forma práctica es dejar de evaluar respuestas sueltas y mirar la relación entre situación y decisión. Primero se acuerda con el negocio qué situaciones importan de verdad: tipo de cliente, etapa de la conversación, disponibilidad, urgencia. Luego se revisan conversaciones reales y se comprueba si, ante la misma situación, el asistente toma la misma decisión.</p>
+<p>Cuando no lo hace, conviene preguntar por qué antes de corregir. A veces es simple ruido que se resuelve con reglas o ejemplos más claros; otras veces la situación esconde una diferencia que nadie había descrito, y entonces lo que falta no es una instrucción más, sino una variable nueva en la descripción del negocio.</p>
+
+<h2>Ecos <em>actuales</em></h2>
+<p>La idea reaparece en trabajos recientes. Virgo y coautores propusieron en 2025 una versión del teorema para agentes encarnados, y estudios de 2026, como el de Aman Mehta, miden cuántas secuencias de acciones distintas produce un mismo agente de IA ante la misma tarea.</p>
+
+<h2>Lo que nos <em>llevamos</em></h2>
+<p>Para quien construye productos, la lección es que todo sistema que decide lleva un modelo, explícito o implícito. Hacerlo explícito, aunque sea con pocas variables, convierte el comportamiento en algo que se puede revisar, discutir con el cliente y mejorar.</p>
+<p>La segunda lección es de humildad: el buen modelo no es el más detallado, sino el que distingue solo lo necesario. Ashby insistía en que la complejidad sobrante también es un error de diseño. Agrupar bien es tan importante como separar bien.</p>
+
+<div class="faq">
+<h2>Preguntas frecuentes</h2>
+<h3>¿Quién fue W. Ross Ashby?</h3>
+<p>W. Ross Ashby (1903–1972) fue un psiquiatra inglés y uno de los pioneros de la cibernética. Ashby construyó el homeostato y formuló la ley de la variedad requerida en An Introduction to Cybernetics (1956).</p>
+<h3>¿Dónde se publicó el teorema del buen regulador?</h3>
+<p>El teorema del buen regulador se publicó en 1970 en el International Journal of Systems Science, volumen 1, número 2, páginas 89 a 97. El artículo de Conant y Ashby puede leerse en PDF en el sitio de Principia Cybernetica.</p>
+<h3>¿Qué relación tiene el teorema del buen regulador con la inteligencia artificial?</h3>
+<p>El teorema del buen regulador sugiere que un sistema que controla bien su entorno necesita alguna representación de ese entorno. Por eso se usa como referencia en debates sobre modelos del mundo en agentes de IA y sobre cómo evaluar su consistencia.</p>
+</div>
+
+<h2>Para leer más</h2>
+<p>W. Ross Ashby, An Introduction to Cybernetics (1956).<br>Bruce A. Francis y W. Murray Wonham, «The internal model principle of control theory», Automatica (1976).</p>
+
+<h2>Fuentes</h2>
+<p><a href="http://pespmc1.vub.ac.be/books/Conant_Ashby.pdf">«Every good regulator of a system must be a model of that system», Roger C. Conant y W. Ross Ashby, International Journal of Systems Science, 1970</a></p>
+<p><a href="https://en.wikipedia.org/wiki/Good_regulator">«Good regulator», Wikipedia, consultado en 2026</a></p>
+<p><a href="https://johncarlosbaez.wordpress.com/2016/01/27/the-good-regulator-theorem/">«The Good Regulator Theorem», John Baez, Azimuth, 2016</a></p>
+<p><a href="https://arxiv.org/abs/2508.06326">«A good regulator theorem for embodied agents», Nathaniel Virgo, Martin Biehl, Manuel Baltieri y Matteo Capucci, arXiv, 2025</a></p>
+<p><a href="https://arxiv.org/abs/2602.11619">«When Agents Disagree With Themselves», Aman Mehta, arXiv, 2026</a></p>
+</div></section>
+<footer><div class="w">Want it. Analyze it. Build it<b>.</b> · Wantalyze Lab Notes · Serie Biblioteca Vintage 033</div></footer>
+</body>
+</html>

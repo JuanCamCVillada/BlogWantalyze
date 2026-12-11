@@ -1,5 +1,13 @@
 [
   {
+    "numero": "033",
+    "titulo": "Regular es modelar",
+    "slug": "regular-es-modelar",
+    "ruta": "posts/033-regular-es-modelar/",
+    "miniatura": "posts/033-regular-es-modelar/miniatura.png",
+    "fecha": "2026-12-11"
+  },
+  {
     "numero": "032",
     "titulo": "La retícula que se deforma",
     "slug": "la-reticula-que-se-deforma",
