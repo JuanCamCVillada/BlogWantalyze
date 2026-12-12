@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La máquina que compara ideas · Wantalyze</title>
+<meta name="description" content="En 1851 Alfred Smee describió dos máquinas para comparar ideas atributo por atributo. Qué propuso y qué enseña hoy a quien diseña software con IA.">
+<meta property="og:title" content="La máquina que compara ideas">
+<meta property="og:description" content="En 1851 Alfred Smee describió dos máquinas para comparar ideas atributo por atributo. Qué propuso y qué enseña hoy a quien diseña software con IA.">
+<meta property="og:image" content="miniatura.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&family=Instrument+Serif:ital@1&family=JetBrains+Mono&display=swap">
+<style>:root{--p:#F9FEFD;--l:#E5E7EB;--i:#111827;--d:#00569E;--s:#00B5F8;--g:#62CFFE;--m:#E0F1FF;--e:cubic-bezier(.2,.8,.2,1);--sans:-apple-system,BlinkMacSystemFont,Inter,system-ui,sans-serif;--mono:ui-monospace,"JetBrains Mono",Menlo,monospace;--serif:"Instrument Serif",Georgia,serif}*{box-sizing:border-box}body{margin:0;background:var(--p);color:var(--i);font:17px/1.6 var(--sans)}a{color:var(--d)}.lb{font:500 11px/1.3 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--d)}em{font-family:var(--serif);font-weight:400;color:var(--d)}nav{position:sticky;top:0;z-index:9;background:var(--p);border-bottom:1px solid var(--i);display:flex;justify-content:space-between;padding:10px 24px}.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--s);margin-right:6px}.w{max-width:1080px;margin:0 auto;padding:0 24px}.hero{background:linear-gradient(var(--p),var(--m))}.hero .w{display:grid;grid-template-columns:1fr 1fr;gap:40px;padding:56px 24px;align-items:center}h1{font-weight:900;font-size:clamp(42px,7vw,80px);line-height:.95;letter-spacing:-.035em;margin:14px 0 22px}.fi{border-top:1.5px solid var(--i);padding-top:10px;font:13px/1.6 var(--mono)}.pl{margin:0;border:1.5px solid var(--i);box-shadow:6px 6px 0 var(--d);background:var(--p) repeating-linear-gradient(0deg,rgba(0,86,158,.1) 0 1px,transparent 1px 64px),repeating-linear-gradient(90deg,rgba(0,86,158,.1) 0 1px,transparent 1px 64px)}.pl svg{display:block;width:100%;height:auto}section{padding:56px 0;border-top:1px solid var(--l)}.c{display:grid;grid-template-columns:180px 1fr;gap:40px}.pr{max-width:68ch}h2{font-size:clamp(26px,4vw,36px);letter-spacing:-.02em;margin:0 0 20px}.core{background:var(--m);border:1.5px solid var(--i);padding:28px 32px;font-size:clamp(20px,2.6vw,25px);line-height:1.35}.win{border:2px solid var(--i);box-shadow:6px 6px 0 var(--d);transition:transform .2s var(--e),box-shadow .2s var(--e)}.win:hover{transform:translate(-2px,-2px);box-shadow:8px 8px 0 var(--d)}.bar{display:flex;gap:8px;align-items:center;height:28px;padding:0 8px;border-bottom:2px solid var(--i);font:12px var(--mono);text-transform:uppercase}.bar i{flex:1;height:12px;background:repeating-linear-gradient(var(--i) 0 2px,transparent 2px 4px)}.bd{padding:20px}.inv .bd{background:var(--i);color:var(--p)}.duo,.fl{display:grid;gap:24px}.duo{grid-template-columns:1fr 1fr}.fl{grid-template-columns:repeat(3,1fr)}.fl>div{border:1.5px solid var(--i);padding:22px}.n{font:900 52px/1 var(--sans);color:var(--m);-webkit-text-stroke:1.5px var(--d)}.log{font:14px/1.7 var(--mono)}footer{background:var(--i);color:var(--p);padding:40px 0;font:500 12px var(--mono);letter-spacing:.12em;text-transform:uppercase}footer b{color:var(--s)}@keyframes up{from{opacity:0;transform:translateY(16px)}}@keyframes dr{to{stroke-dashoffset:0}}@keyframes fd{from{opacity:0}}@keyframes pu{50%{transform:scale(1.7);opacity:.45}}.hero .lb,h1,.fi{animation:up .8s var(--e) both}h1{animation-delay:.12s}.fi{animation-delay:.24s}.pl{animation:fd .6s .2s both}.pl svg :is(path,line,circle,rect,polyline,ellipse):not([stroke-dasharray]){stroke-dasharray:1200;stroke-dashoffset:1200;animation:dr 2.6s .3s var(--e) forwards}.pl svg text{animation:fd .6s 1.6s both}.sp,.dot{transform-box:fill-box;transform-origin:center;animation:pu 2.4s 2.8s ease-in-out infinite}.dot{animation-delay:0s}@supports(animation-timeline:view()){section>.w{animation:up linear both;animation-timeline:view();animation-range:entry 0% entry 40%}.g :is(line,path){stroke-dasharray:400;stroke-dashoffset:400;animation:dr linear both;animation-timeline:view();animation-range:entry 10% cover 40%}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}@media(max-width:820px){.hero .w,.duo,.c,.fl{grid-template-columns:1fr}}.dek{font-size:20px;line-height:1.45;max-width:34ch;margin:0 0 20px}.ar{max-width:760px}.ar p{max-width:68ch}.ar h2{margin-top:48px}.ar h3{font-size:20px;margin:28px 0 8px}.pull{margin:40px 0;padding:24px 28px;background:var(--m);border:1.5px solid var(--i);font-size:clamp(20px,2.6vw,25px);line-height:1.35}.tldr{margin:0 0 40px;padding:20px 24px;border-left:3px solid var(--d);background:var(--m);font-size:18px}.faq{margin-top:56px;border-top:1.5px solid var(--i);padding-top:8px}</style>
+</head>
+<body>
+<nav><span class="lb">WANTALYZE // LAB NOTES</span><span class="lb"><b class=dot></b>BLOG · 06.15°N 75.37°W</span></nav>
+<header class="hero"><div class="w">
+<div>
+<p class="lb">[ LAB NOTES ] // IA antigua y futuristas</p>
+<h1>La máquina que <em>compara</em> ideas</h1>
+<p class="dek">En 1851, un cirujano londinense imaginó una máquina que ponía dos ideas frente a frente, clavija contra clavija. Su lección sigue vigente: comparar bien es señalar en qué se parecen y en qué no.</p>
+</div>
+<figure class="pl"><svg role="img" aria-label="Lámina ilustrativa de la máquina diferencial de Smee: dos columnas, idea A e idea B, con clavijas por atributo que se encuentran en el centro donde coinciden o chocan." viewBox="0 0 480 360" xmlns="http://www.w3.org/2000/svg" font-family="ui-monospace,JetBrains Mono,Menlo,monospace" font-size="11" fill="none" stroke-width="1.5">
+<text x="24" y="30" fill="#00569E" stroke="none">FIG. 1 · MÁQUINA DIFERENCIAL (ILUSTRATIVA)</text>
+<rect x="40" y="60" width="140" height="250" stroke="#111827"/>
+<rect x="300" y="60" width="140" height="250" stroke="#111827"/>
+<line x1="240" y1="48" x2="240" y2="322" stroke="#00569E" stroke-dasharray="4 4"/>
+<text x="56" y="80" fill="#111827" stroke="none">IDEA A</text>
+<text x="370" y="80" fill="#111827" stroke="none">IDEA B</text>
+<line x1="180" y1="105" x2="236" y2="105" stroke="#00569E"/>
+<line x1="300" y1="105" x2="244" y2="105" stroke="#00569E"/>
+<circle cx="236" cy="105" r="4" stroke="#111827"/>
+<circle cx="244" cy="105" r="4" stroke="#111827"/>
+<line x1="180" y1="145" x2="214" y2="145" stroke="#00569E"/>
+<circle cx="214" cy="145" r="4" stroke="#111827"/>
+<line x1="180" y1="185" x2="236" y2="185" stroke="#00569E"/>
+<line x1="300" y1="185" x2="244" y2="185" stroke="#00569E"/>
+<circle cx="236" cy="185" r="4" stroke="#111827"/>
+<circle cx="244" cy="185" r="4" stroke="#111827"/>
+<line x1="300" y1="225" x2="266" y2="225" stroke="#00569E"/>
+<circle cx="266" cy="225" r="4" stroke="#111827"/>
+<line x1="180" y1="265" x2="236" y2="265" stroke="#00569E"/>
+<line x1="300" y1="265" x2="244" y2="265" stroke="#00569E"/>
+<circle class="sp" cx="240" cy="265" r="6" fill="#00B5F8" stroke="#111827"/>
+<text x="56" y="109" fill="#00569E" stroke="none">coincide</text>
+<text x="56" y="149" fill="#00569E" stroke="none">solo A</text>
+<text x="316" y="229" fill="#00569E" stroke="none">solo B</text>
+<text x="56" y="269" fill="#00569E" stroke="none">choque</text>
+<polyline points="456,95 462,95 462,275 456,275" stroke="#111827"/>
+<text x="400" y="340" fill="#111827" stroke="none">5 atributos</text>
+<text x="24" y="340" fill="#111827" stroke="none">clavija = atributo</text>
+</svg></figure>
+</div></header>
+<section><div class="w ar">
+<p class="tldr"><strong>En esta nota:</strong> Alfred Smee, cirujano del Banco de Inglaterra, publicó en Londres en 1851 <i>The Process of Thought Adapted to Words and Language</i>, donde describe una máquina relacional y una máquina diferencial para representar y comparar ideas por sus atributos. Nunca se construyeron a escala, pero anticipan el almacenamiento y la recuperación de información por coincidencia. La lección para hoy: una comparación útil muestra atributo por atributo dónde dos cosas coinciden, difieren o se contradicen.</p>
+
+<h2>Un cirujano con <em>pila</em> propia</h2>
+<p>Alfred Smee (1818–1877) fue cirujano del Banco de Inglaterra y un experimentador incansable. En 1840 presentó una pila voltaica de diseño propio, conocida como la pila de Smee, que se usó durante décadas en telegrafía y galvanoplastia. Esa familiaridad con la electricidad moldeó su manera de entender la mente.</p>
+<p>Smee llamaba «electro-biología» a la hipótesis de que pensar es un fenómeno eléctrico. En su visión, una idea es el conjunto de fibras nerviosas que se activan juntas, de modo que cualquier idea puede describirse como una lista de atributos presentes o ausentes. Era una especulación, porque en su época no existían herramientas para estudiar el cerebro de verdad, pero era una especulación fértil.</p>
+<p>En 1851 publicó un libro breve, de menos de cien páginas, con un capítulo VII dedicado a dos artefactos. Su razonamiento era directo: si el pensamiento sigue principios fijos, se pueden construir mecanismos que sigan los mismos principios.</p>
+<p>La máquina relacional representaba una idea como una hilera de piezas con bisagras y clavijas, una por cada atributo. Servía para comprobar si algo pertenecía a una clase o tenía una propiedad. La máquina diferencial iba un paso más allá: colocaba dos ideas enfrentadas para que sus clavijas revelaran, por contacto, dónde coincidían y dónde se separaban.</p>
+<p>Smee fue honesto con los límites. Calculó que una máquina relacional completa ocuparía una superficie mayor que Londres y que su propio peso la destruiría. Las propuso como herramientas para pensar con claridad y para desenmascarar los razonamientos tramposos, a los que dedicó todo un capítulo.</p>
+
+<h2>Lo que muestra la <em>lámina</em></h2>
+<p>La ilustración que acompaña esta nota es una reconstrucción libre, no un plano original. A la izquierda está la idea A y a la derecha la idea B; cada línea horizontal es un atributo. Cuando ambas clavijas llegan al centro, el atributo coincide; cuando solo avanza una, hay diferencia; y el punto marcado en el centro señala un choque, dos valores incompatibles para el mismo atributo.</p>
+<p class="pull">Comparar dos ideas no es medir cuánto se parecen, sino ver atributo por atributo dónde coinciden, dónde sobra algo y dónde chocan.</p>
+
+<h2>Del latón a la <em>inteligencia</em> artificial</h2>
+<p>El cuello de botella de Smee no era la mecánica, sino la traducción: alguien tenía que convertir cada idea en clavijas, a mano, decidiendo qué atributos contaban. Hoy los modelos de lenguaje hacen bien justamente esa parte, porque leen texto libre y lo convierten en campos estructurados.</p>
+<p>Eso permite recuperar el espíritu de la máquina diferencial: dejar que la IA extraiga los atributos y que la comparación se haga con reglas claras y verificables. Frente a una medida de similitud que solo dice «se parecen mucho», una comparación por atributos explica en qué se parecen y en qué no, que es lo que una persona necesita para decidir.</p>
+
+<h2>¿Qué fueron las máquinas relacional y diferencial de Alfred Smee?</h2>
+<p>Las máquinas relacional y diferencial son dos dispositivos mecánicos que Alfred Smee describió en 1851 en <i>The Process of Thought Adapted to Words and Language</i>. La máquina relacional codificaba una idea como un conjunto de atributos mediante piezas con clavijas y permitía consultar si algo pertenecía a una categoría o tenía una propiedad.</p>
+<p>La máquina diferencial enfrentaba dos ideas para mostrar sus coincidencias y diferencias. Ninguna se construyó a escala práctica, pero hoy se citan entre las primeras propuestas de almacenar y recuperar información con una máquina.</p>
+
+<h2>¿Cómo comparar versiones de un texto o de una regla de negocio sin perder detalles?</h2>
+<p>Un método fiable es dejar de comparar textos completos y comparar campos. Primero se acuerda una ficha con los atributos que importan (por ejemplo: qué se ofrece, a qué precio, en qué horario, bajo qué condición y con qué excepción); luego cada versión se descompone en esa ficha, y por último se revisa campo por campo.</p>
+<p>Así los cambios dejan de ser una impresión general y se vuelven concretos: este campo es igual, este falta, este contradice al anterior. Si se usa IA para extraer los campos, conviene guardar el fragmento exacto del que sale cada valor, para que una persona pueda verificarlo.</p>
+
+<h2>Ecos <em>actuales</em></h2>
+<p>La idea de comparar contenidos para encontrar duplicados y contradicciones aparece hoy en herramientas de gestión del conocimiento, como las funciones de detección de contenido duplicado de Document360 o de contenido conflictivo de Bloomfire.</p>
+
+<h2>Lo que nos <em>llevamos</em></h2>
+<p>Una buena comparación no termina en un número. Termina en una lista de diferencias que alguien puede señalar con el dedo y resolver. Cuando diseñamos software, esa claridad vale más que cualquier puntaje de similitud.</p>
+<p>La otra lección es de reparto de trabajo. Smee intuyó que la parte mecánica de comparar se puede automatizar; lo que no podía automatizar era describir. Hoy la IA puede describir, y el diseño sensato deja la decisión final en reglas transparentes y en personas.</p>
+
+<div class="faq">
+<h2>Preguntas frecuentes</h2>
+<h3>¿Quién fue Alfred Smee?</h3>
+<p>Alfred Smee (1818–1877) fue un cirujano y científico británico, cirujano del Banco de Inglaterra e inventor de la pila de Smee. Alfred Smee también escribió sobre la base eléctrica del pensamiento y describió en 1851 dos máquinas para representar y comparar ideas.</p>
+<h3>¿Se construyó alguna vez la máquina diferencial de Smee?</h3>
+<p>La máquina diferencial de Smee no se construyó a escala práctica. Smee la presentó como un modelo para entender el razonamiento y reconoció que una versión completa sería físicamente inviable.</p>
+<h3>¿Qué relación tiene la máquina de Smee con la inteligencia artificial?</h3>
+<p>La máquina de Smee representaba ideas como conjuntos de atributos y las comparaba por coincidencia, una noción cercana a los vectores de características que usa hoy la inteligencia artificial. La diferencia es que la inteligencia artificial actual puede extraer esos atributos de texto libre, la tarea que en 1851 debía hacerse a mano.</p>
+</div>
+
+<h2>Para leer más</h2>
+<p>George Boole, <i>An Investigation of the Laws of Thought</i> (1854).<br>Martin Gardner, <i>Logic Machines and Diagrams</i> (1958).</p>
+
+<h2>Fuentes</h2>
+<p class="log">
+<a href="https://doi.org/10.3931/e-rara-95051">Alfred Smee, The Process of Thought Adapted to Words and Language (1851), ETH-Bibliothek Zürich, e-rara</a><br>
+<a href="https://openlibrary.org/books/OL7016528M">Open Library / Internet Archive, registro OL7016528M</a><br>
+<a href="https://www.consciousentities.com/2016/01/">Peter Hankins, Conscious Entities (2016)</a><br>
+<a href="https://thesciencebookstore.com/thesciencebookstore/2014/01/found-poetry-in-a-bio-electric-early-computer-work-1851.html">John F. Ptak, JF Ptak Science Books (2014)</a><br>
+<a href="https://docs.document360.com/docs/duplicate-content-detection">Document360, Duplicate content detection (2026)</a><br>
+<a href="https://bloomfire.com/blog/conflicting-content-detection-guide/">Bloomfire, Conflicting content detection (2026)</a>
+</p>
+</div></section>
+<footer><div class="w">Want it. Analyze it. Build it<b>.</b> · Wantalyze Lab Notes · Serie Biblioteca Vintage 034</div></footer>
+</body>
+</html>

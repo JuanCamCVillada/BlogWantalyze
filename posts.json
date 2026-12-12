@@ -1,5 +1,13 @@
 [
   {
+    "numero": "034",
+    "titulo": "La máquina que compara ideas",
+    "slug": "la-maquina-que-compara-ideas",
+    "ruta": "posts/034-la-maquina-que-compara-ideas/",
+    "miniatura": "posts/034-la-maquina-que-compara-ideas/miniatura.png",
+    "fecha": "2026-12-12"
+  },
+  {
     "numero": "033",
     "titulo": "Regular es modelar",
     "slug": "regular-es-modelar",
