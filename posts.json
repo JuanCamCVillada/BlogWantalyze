@@ -1,5 +1,13 @@
 [
   {
+    "numero": "035",
+    "titulo": "El arte de saltar",
+    "slug": "el-arte-de-saltar",
+    "ruta": "posts/035-el-arte-de-saltar/",
+    "miniatura": "posts/035-el-arte-de-saltar/miniatura.png",
+    "fecha": "2026-12-13"
+  },
+  {
     "numero": "034",
     "titulo": "La máquina que compara ideas",
     "slug": "la-maquina-que-compara-ideas",
