@@ -1,5 +1,13 @@
 [
   {
+    "numero": "036",
+    "titulo": "Ritmo por interferencia",
+    "slug": "ritmo-por-interferencia",
+    "ruta": "posts/036-ritmo-por-interferencia/",
+    "miniatura": "posts/036-ritmo-por-interferencia/miniatura.png",
+    "fecha": "2026-12-14"
+  },
+  {
     "numero": "035",
     "titulo": "El arte de saltar",
     "slug": "el-arte-de-saltar",
