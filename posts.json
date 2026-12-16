@@ -1,5 +1,13 @@
 [
   {
+    "numero": "038",
+    "titulo": "Fósforos que aprenden",
+    "slug": "fosforos-que-aprenden",
+    "ruta": "posts/038-fosforos-que-aprenden/",
+    "miniatura": "posts/038-fosforos-que-aprenden/miniatura.png",
+    "fecha": "2026-12-16"
+  },
+  {
     "numero": "037",
     "titulo": "El látigo de los pedidos",
     "slug": "el-latigo-de-los-pedidos",
