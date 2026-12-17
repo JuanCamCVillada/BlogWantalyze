@@ -1,5 +1,13 @@
 [
   {
+    "numero": "039",
+    "titulo": "El antílope es un documento",
+    "slug": "el-antilope-es-un-documento",
+    "ruta": "posts/039-el-antilope-es-un-documento/",
+    "miniatura": "posts/039-el-antilope-es-un-documento/miniatura.png",
+    "fecha": "2026-12-17"
+  },
+  {
     "numero": "038",
     "titulo": "Fósforos que aprenden",
     "slug": "fosforos-que-aprenden",
