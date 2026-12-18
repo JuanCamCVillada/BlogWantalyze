@@ -1,5 +1,13 @@
 [
   {
+    "numero": "040",
+    "titulo": "La mesa de la diferencia",
+    "slug": "la-mesa-de-la-diferencia",
+    "ruta": "posts/040-la-mesa-de-la-diferencia/",
+    "miniatura": "posts/040-la-mesa-de-la-diferencia/miniatura.png",
+    "fecha": "2026-12-18"
+  },
+  {
     "numero": "039",
     "titulo": "El antílope es un documento",
     "slug": "el-antilope-es-un-documento",

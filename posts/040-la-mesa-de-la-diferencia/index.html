@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>La mesa de la diferencia · Wantalyze</title>
+<meta name="description" content="Cómo los cánones de inducción de John Stuart Mill (1843) enseñan a aislar causas comparando casos, y qué aportan hoy al análisis con IA.">
+<meta property="og:title" content="La mesa de la diferencia · Wantalyze">
+<meta property="og:description" content="Cómo los cánones de inducción de John Stuart Mill (1843) enseñan a aislar causas comparando casos, y qué aportan hoy al análisis con IA.">
+<meta property="og:image" content="miniatura.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&family=Instrument+Serif:ital@1&family=JetBrains+Mono&display=swap">
+<style>:root{--p:#F9FEFD;--l:#E5E7EB;--i:#111827;--d:#00569E;--s:#00B5F8;--g:#62CFFE;--m:#E0F1FF;--e:cubic-bezier(.2,.8,.2,1);--sans:-apple-system,BlinkMacSystemFont,Inter,system-ui,sans-serif;--mono:ui-monospace,"JetBrains Mono",Menlo,monospace;--serif:"Instrument Serif",Georgia,serif}*{box-sizing:border-box}body{margin:0;background:var(--p);color:var(--i);font:17px/1.6 var(--sans)}a{color:var(--d)}.lb{font:500 11px/1.3 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--d)}em{font-family:var(--serif);font-weight:400;color:var(--d)}nav{position:sticky;top:0;z-index:9;background:var(--p);border-bottom:1px solid var(--i);display:flex;justify-content:space-between;padding:10px 24px}.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--s);margin-right:6px}.w{max-width:1080px;margin:0 auto;padding:0 24px}.hero{background:linear-gradient(var(--p),var(--m))}.hero .w{display:grid;grid-template-columns:1fr 1fr;gap:40px;padding:56px 24px;align-items:center}h1{font-weight:900;font-size:clamp(42px,7vw,80px);line-height:.95;letter-spacing:-.035em;margin:14px 0 22px}.fi{border-top:1.5px solid var(--i);padding-top:10px;font:13px/1.6 var(--mono)}.pl{margin:0;border:1.5px solid var(--i);box-shadow:6px 6px 0 var(--d);background:var(--p) repeating-linear-gradient(0deg,rgba(0,86,158,.1) 0 1px,transparent 1px 64px),repeating-linear-gradient(90deg,rgba(0,86,158,.1) 0 1px,transparent 1px 64px)}.pl svg{display:block;width:100%;height:auto}section{padding:56px 0;border-top:1px solid var(--l)}.c{display:grid;grid-template-columns:180px 1fr;gap:40px}.pr{max-width:68ch}h2{font-size:clamp(26px,4vw,36px);letter-spacing:-.02em;margin:0 0 20px}.core{background:var(--m);border:1.5px solid var(--i);padding:28px 32px;font-size:clamp(20px,2.6vw,25px);line-height:1.35}.win{border:2px solid var(--i);box-shadow:6px 6px 0 var(--d);transition:transform .2s var(--e),box-shadow .2s var(--e)}.win:hover{transform:translate(-2px,-2px);box-shadow:8px 8px 0 var(--d)}.bar{display:flex;gap:8px;align-items:center;height:28px;padding:0 8px;border-bottom:2px solid var(--i);font:12px var(--mono);text-transform:uppercase}.bar i{flex:1;height:12px;background:repeating-linear-gradient(var(--i) 0 2px,transparent 2px 4px)}.bd{padding:20px}.inv .bd{background:var(--i);color:var(--p)}.duo,.fl{display:grid;gap:24px}.duo{grid-template-columns:1fr 1fr}.fl{grid-template-columns:repeat(3,1fr)}.fl>div{border:1.5px solid var(--i);padding:22px}.n{font:900 52px/1 var(--sans);color:var(--m);-webkit-text-stroke:1.5px var(--d)}.log{font:14px/1.7 var(--mono)}footer{background:var(--i);color:var(--p);padding:40px 0;font:500 12px var(--mono);letter-spacing:.12em;text-transform:uppercase}footer b{color:var(--s)}@keyframes up{from{opacity:0;transform:translateY(16px)}}@keyframes dr{to{stroke-dashoffset:0}}@keyframes fd{from{opacity:0}}@keyframes pu{50%{transform:scale(1.7);opacity:.45}}.hero .lb,h1,.fi{animation:up .8s var(--e) both}h1{animation-delay:.12s}.fi{animation-delay:.24s}.pl{animation:fd .6s .2s both}.pl svg :is(path,line,circle,rect,polyline,ellipse):not([stroke-dasharray]){stroke-dasharray:1200;stroke-dashoffset:1200;animation:dr 2.6s .3s var(--e) forwards}.pl svg text{animation:fd .6s 1.6s both}.sp,.dot{transform-box:fill-box;transform-origin:center;animation:pu 2.4s 2.8s ease-in-out infinite}.dot{animation-delay:0s}@supports(animation-timeline:view()){section>.w{animation:up linear both;animation-timeline:view();animation-range:entry 0% entry 40%}.g :is(line,path){stroke-dasharray:400;stroke-dashoffset:400;animation:dr linear both;animation-timeline:view();animation-range:entry 10% cover 40%}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}@media(max-width:820px){.hero .w,.duo,.c,.fl{grid-template-columns:1fr}}.dek{font-size:20px;line-height:1.45;max-width:34ch;margin:0 0 20px}.ar{max-width:760px}.ar p{max-width:68ch}.ar h2{margin-top:48px}.ar h3{font-size:20px;margin:28px 0 8px}.pull{margin:40px 0;padding:24px 28px;background:var(--m);border:1.5px solid var(--i);font-size:clamp(20px,2.6vw,25px);line-height:1.35}.tldr{margin:0 0 40px;padding:20px 24px;border-left:3px solid var(--d);background:var(--m);font-size:18px}.faq{margin-top:56px;border-top:1.5px solid var(--i);padding-top:8px}</style>
+</head>
+<body>
+<nav><span class="lb">WANTALYZE // LAB NOTES</span><span class="lb"><b class="dot"></b>BLOG · 06.15°N 75.37°W</span></nav>
+<header class="hero"><div class="w">
+<div>
+<p class="lb">[ LAB NOTES ] // filosofía de la ciencia</p>
+<h1>La mesa de la <em>diferencia</em></h1>
+<p class="dek">En 1843, John Stuart Mill escribió cinco reglas para encontrar causas comparando casos. Siguen siendo la forma más honesta de pasar de una sospecha a una evidencia.</p>
+</div>
+<figure class="pl">
+<svg role="img" aria-label="Tabla de instancias del método de la diferencia de Mill: dos casos idénticos en las circunstancias A, B y C; solo el primero tiene D y solo el primero muestra el efecto, por lo que D queda señalada como causa." viewBox="0 0 600 420" xmlns="http://www.w3.org/2000/svg" font-family="ui-monospace,JetBrains Mono,Menlo,monospace">
+<rect x="20" y="20" width="560" height="380" fill="none" stroke="#111827" stroke-width="1.5"/>
+<text x="40" y="50" font-size="12" fill="#00569E" letter-spacing="1.5">CANON II · MÉTODO DE LA DIFERENCIA</text>
+<text x="150" y="98" font-size="14" fill="#111827" text-anchor="middle">A</text>
+<text x="230" y="98" font-size="14" fill="#111827" text-anchor="middle">B</text>
+<text x="310" y="98" font-size="14" fill="#111827" text-anchor="middle">C</text>
+<text x="390" y="98" font-size="14" fill="#111827" text-anchor="middle">D</text>
+<text x="515" y="98" font-size="12" fill="#00569E" text-anchor="middle">EFECTO</text>
+<line x1="30" y1="115" x2="570" y2="115" stroke="#111827" stroke-width="1.5"/>
+<line x1="30" y1="210" x2="570" y2="210" stroke="#111827"/>
+<line x1="30" y1="305" x2="570" y2="305" stroke="#111827" stroke-width="1.5"/>
+<line x1="455" y1="75" x2="455" y2="305" stroke="#111827"/>
+<text x="40" y="166" font-size="11" fill="#111827">CASO 1</text>
+<text x="40" y="261" font-size="11" fill="#111827">CASO 2</text>
+<circle cx="150" cy="162" r="14" fill="#00569E" stroke="#00569E" stroke-width="1.5"/>
+<circle cx="230" cy="162" r="14" fill="#00569E" stroke="#00569E" stroke-width="1.5"/>
+<circle cx="310" cy="162" r="14" fill="#00569E" stroke="#00569E" stroke-width="1.5"/>
+<circle cx="390" cy="162" r="14" fill="#00569E" stroke="#00569E" stroke-width="1.5"/>
+<circle cx="515" cy="162" r="16" fill="#111827" stroke="#111827" stroke-width="1.5"/>
+<circle cx="150" cy="257" r="14" fill="#00569E" stroke="#00569E" stroke-width="1.5"/>
+<circle cx="230" cy="257" r="14" fill="#00569E" stroke="#00569E" stroke-width="1.5"/>
+<circle cx="310" cy="257" r="14" fill="#00569E" stroke="#00569E" stroke-width="1.5"/>
+<circle cx="390" cy="257" r="14" fill="none" stroke="#111827" stroke-width="1.5"/>
+<circle cx="515" cy="257" r="16" fill="none" stroke="#111827" stroke-width="1.5"/>
+<rect x="358" y="122" width="64" height="176" fill="none" stroke="#00569E" stroke-width="1.5" stroke-dasharray="5 4"/>
+<path d="M410 162 H492 M482 154 L494 162 L482 170" fill="none" stroke="#111827" stroke-width="1.5"/>
+<line x1="358" y1="335" x2="422" y2="335" stroke="#00569E" stroke-width="1.5"/>
+<line x1="358" y1="327" x2="358" y2="343" stroke="#00569E" stroke-width="1.5"/>
+<line x1="422" y1="327" x2="422" y2="343" stroke="#00569E" stroke-width="1.5"/>
+<text x="390" y="362" font-size="11" fill="#00569E" text-anchor="middle">Δ = 1 CIRCUNSTANCIA</text>
+<text x="40" y="388" font-size="10" fill="#111827">TABLA DE INSTANCIAS · ESQUEMA ILUSTRATIVO</text>
+<circle class="sp" cx="411" cy="140" r="5" fill="#00B5F8"/>
+</svg>
+</figure>
+</div></header>
+<section><div class="w ar">
+<p class="tldr"><strong>En esta nota:</strong> Los métodos de Mill son cinco cánones de inducción que John Stuart Mill publicó en 1843 en <em>A System of Logic</em> (Libro III, capítulo VIII): acuerdo, diferencia, método conjunto, residuos y variaciones concomitantes. Su lección para hoy es que una causa se aísla comparando casos que solo se diferencian en una cosa, y que la inteligencia artificial puede ayudar a leer los casos, pero la comparación debe seguir siendo explícita y verificable.</p>
+
+<h2>Un empleado de la India House ordena la <em>sospecha</em></h2>
+<p>John Stuart Mill tenía 36 años en 1843 y trabajaba de día en las oficinas de la East India Company, en Londres. Por las noches terminó un libro que no prometía una teoría nueva, sino orden: <em>A System of Logic, Ratiocinative and Inductive</em>. Su ambición era modesta en apariencia y enorme en la práctica: describir cómo se razona bien cuando se pasa de lo observado a lo general.</p>
+<p>El tercer libro está dedicado a la inducción. En su capítulo VIII, titulado «De los cuatro métodos de investigación experimental», Mill enuncia en realidad cinco cánones. El de acuerdo busca lo que comparten todos los casos donde aparece un efecto. El de diferencia compara un caso con efecto y otro sin él que coinciden en todo lo demás. El método conjunto combina ambos, el de residuos resta lo ya explicado y el de variaciones concomitantes observa si una circunstancia y un efecto suben y bajan juntos.</p>
+<p>Detrás de los cinco hay una misma imagen: una tabla. En las filas van los casos, en las columnas las circunstancias y al final el efecto. Comparar es recorrer esa tabla buscando la fila que se parece a otra en todo menos en una casilla. Cuando la encuentra, Mill señala esa casilla como causa, o como parte indispensable de ella.</p>
+<p>En el capítulo siguiente pone las reglas a trabajar con ejemplos científicos de su tiempo, entre ellos la explicación del rocío que el médico William Charles Wells había publicado en 1814. Y en el libro VI deja escrita la letra pequeña: en las ciencias sociales el método de la diferencia casi nunca es aplicable, porque no existen dos sociedades idénticas salvo en un detalle.</p>
+<p>Esa advertencia no cerró el tema. En 1987, el sociólogo Charles C. Ragin tradujo el acuerdo y la diferencia al álgebra booleana en <em>The Comparative Method</em> y fundó el Análisis Cualitativo Comparado (QCA), una técnica para comparar con rigor un número pequeño de casos complejos.</p>
+
+<h2>Lo que muestra la <em>lámina</em></h2>
+<p>La lámina es un esquema ilustrativo del canon de la diferencia. Dos casos comparten las circunstancias A, B y C. Solo el primero tiene la circunstancia D, y solo el primero muestra el efecto. El recuadro punteado marca la única columna que cambia entre ambas filas y la cota debajo lo resume: la diferencia entre los casos es exactamente una circunstancia.</p>
+<p class="pull">Una causa no se adivina: se aísla comparando casos que se parecen en todo menos en <em>una</em> cosa. Y antes de buscar lo nuevo, se resta lo que ya está explicado.</p>
+
+<h2>El puente con la <em>IA</em></h2>
+<p>Para Mill, las reglas eran baratas y la tabla carísima. Alguien tenía que leer cada caso, decidir qué circunstancias importaban y marcarlas a mano. Por eso los cánones prosperaron en laboratorios con pocos casos bien controlados y se volvieron una advertencia en los estudios sociales.</p>
+<p>Los modelos de lenguaje cambian el costo de la parte cara. Pueden leer textos largos, como entrevistas, reportes o conversaciones, y marcarlos contra una lista cerrada de circunstancias, citando el pasaje que justifica cada marca. La investigación académica sobre codificación cualitativa asistida por modelos de lenguaje ya explora este terreno. Lo que la lógica de Mill añade es una división del trabajo: el modelo lee, pero la comparación se hace de forma explícita y cualquiera puede revisarla. Y cuando no hay un par de casos limpio, lo honesto es decir que el resultado no es concluyente.</p>
+
+<h2>¿Qué son los métodos de Mill?</h2>
+<p>Los métodos de Mill son cinco reglas de inferencia causal que John Stuart Mill formuló en <em>A System of Logic</em> (1843): el método de acuerdo, el de diferencia, el método conjunto de acuerdo y diferencia, el de residuos y el de variaciones concomitantes. Todos parten de comparar casos donde un efecto aparece o no aparece, y de buscar qué circunstancia acompaña sistemáticamente a ese efecto.</p>
+<p>Siguen enseñándose en lógica, filosofía de la ciencia y metodología de las ciencias sociales. Sus límites también son conocidos: suponen que se observaron todas las circunstancias relevantes, tienen dificultades cuando un mismo efecto puede tener varias causas y no distinguen por sí solos entre correlación y causalidad sin un buen diseño de casos.</p>
+
+<h2>¿Cómo encontrar la causa real de un problema en un producto digital?</h2>
+<p>Primero, convierte la queja en casos concretos: sesiones, pedidos o conversaciones donde el problema ocurrió y otros parecidos donde no ocurrió. Luego define por adelantado, en una lista cerrada, qué circunstancias vas a registrar (dispositivo, paso del flujo, tipo de cliente, versión), para no acomodar las categorías a la conclusión que ya tenías en mente.</p>
+<p>Después busca pares que se parezcan en casi todo y difieran en una sola circunstancia, y resta lo que ya está explicado por causas conocidas. Trata lo que encuentres como hipótesis y confírmalo con un experimento controlado, como una prueba A/B o un cambio aislado. Si tus datos no permiten armar pares limpios, la mejor decisión suele ser recoger mejor información antes de cambiar el producto.</p>
+
+<h2>Ecos <em>actuales</em></h2>
+<p>La herencia de Mill es visible en el Análisis Cualitativo Comparado de Charles Ragin y en sus variantes de conjuntos difusos, y también en la práctica cotidiana de las pruebas A/B, que son en esencia el método de la diferencia ejecutado con aleatorización.</p>
+
+<h2>Lo que nos <em>llevamos</em></h2>
+<p>Una buena explicación no nace de mirar mucho, sino de comparar bien. Antes de preguntar por qué algo falla, conviene preguntar contra qué caso se está comparando y si de verdad ese caso se parece en todo lo demás.</p>
+<p>La segunda lección es de humildad. Mill escribió sus reglas y, en el mismo libro, señaló dónde dejaban de funcionar. Quien construye productos con ayuda de la inteligencia artificial puede imitar ese gesto: usar la máquina para leer más, mantener la comparación a la vista y decir «no concluyente» cuando los datos no alcanzan.</p>
+
+<div class="faq">
+<h2>Preguntas frecuentes</h2>
+<h3>¿En qué libro aparecen los métodos de Mill?</h3>
+<p>Los métodos de Mill aparecen en <em>A System of Logic, Ratiocinative and Inductive</em>, publicado por John Stuart Mill en 1843. Están en el Libro III, capítulo VIII, y el capítulo IX los ilustra con ejemplos científicos.</p>
+<h3>¿Cuál es la diferencia entre el método de acuerdo y el método de la diferencia?</h3>
+<p>El método de acuerdo de Mill compara varios casos donde aparece el efecto y busca la única circunstancia que todos comparten. El método de la diferencia de Mill compara un caso con el efecto y otro sin él, idénticos salvo en una circunstancia, que queda señalada como causa.</p>
+<h3>¿Qué relación tienen los métodos de Mill con el Análisis Cualitativo Comparado?</h3>
+<p>El Análisis Cualitativo Comparado (QCA), propuesto por Charles C. Ragin en 1987, formaliza con álgebra booleana la lógica de los métodos de acuerdo y de diferencia de Mill. El QCA permite además estudiar combinaciones de condiciones que producen un mismo resultado.</p>
+</div>
+
+<h2>Para leer más</h2>
+<p>Charles C. Ragin, <em>The Comparative Method: Moving Beyond Qualitative and Quantitative Strategies</em> (1987; reedición 2014).</p>
+<p>John F. W. Herschel, <em>A Preliminary Discourse on the Study of Natural Philosophy</em> (1830).</p>
+
+<h2>Fuentes</h2>
+<p class="log"><a href="https://www.gutenberg.org/ebooks/26495">John Stuart Mill, A System of Logic, vol. 1, 3.ª ed. (1851), Project Gutenberg</a><br>
+<a href="https://sites.pitt.edu/~jdnorton/teaching/2682_confirmation/2024/pdf/Mill_System_Logic_Book_Ch1-10.pdf">John Stuart Mill, A System of Logic, 8.ª ed., Harper, libros I–III, Universidad de Pittsburgh</a><br>
+<a href="https://www.degruyterbrill.com/document/doi/10.1525/9780520957350-003/pdf">Charles C. Ragin, introducción a la edición de 2014 de The Comparative Method, University of California Press</a><br>
+<a href="https://sk.sagepub.com/ency/edvol/intlpoliticalscience/chpt/configurational-comparative-methods">Configurational Comparative Methods, International Encyclopedia of Political Science, SAGE (2011)</a><br>
+<a href="https://arxiv.org/abs/2304.10548">Ziang Xiao et al., Supporting Qualitative Analysis with Large Language Models, arXiv (2023)</a></p>
+</div></section>
+<footer><div class="w">Want it. Analyze it. Build it<b>.</b> · Wantalyze Lab Notes · Serie Biblioteca Vintage 040</div></footer>
+</body>
+</html>
