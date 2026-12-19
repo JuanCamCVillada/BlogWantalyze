@@ -1,5 +1,13 @@
 [
   {
+    "numero": "041",
+    "titulo": "Los relojes de Hora",
+    "slug": "los-relojes-de-hora",
+    "ruta": "posts/041-los-relojes-de-hora/",
+    "miniatura": "posts/041-los-relojes-de-hora/miniatura.png",
+    "fecha": "2026-12-19"
+  },
+  {
     "numero": "040",
     "titulo": "La mesa de la diferencia",
     "slug": "la-mesa-de-la-diferencia",
