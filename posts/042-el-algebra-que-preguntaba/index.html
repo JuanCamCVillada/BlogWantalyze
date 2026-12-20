@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>El álgebra que preguntaba · Wantalyze</title>
+<meta name="description" content="STUDENT, de Daniel G. Bobrow (MIT, 1964), resolvía problemas de álgebra en inglés y, cuando le faltaba un dato, lo pedía en lugar de inventarlo.">
+<meta property="og:title" content="El álgebra que preguntaba">
+<meta property="og:description" content="STUDENT, de Daniel G. Bobrow (MIT, 1964), resolvía problemas de álgebra en inglés y, cuando le faltaba un dato, lo pedía en lugar de inventarlo.">
+<meta property="og:image" content="miniatura.png">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&family=Instrument+Serif:ital@1&family=JetBrains+Mono&display=swap" rel="stylesheet">
+<style>:root{--p:#F9FEFD;--l:#E5E7EB;--i:#111827;--d:#00569E;--s:#00B5F8;--g:#62CFFE;--m:#E0F1FF;--e:cubic-bezier(.2,.8,.2,1);--sans:-apple-system,BlinkMacSystemFont,Inter,system-ui,sans-serif;--mono:ui-monospace,"JetBrains Mono",Menlo,monospace;--serif:"Instrument Serif",Georgia,serif}*{box-sizing:border-box}body{margin:0;background:var(--p);color:var(--i);font:17px/1.6 var(--sans)}a{color:var(--d)}.lb{font:500 11px/1.3 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--d)}em{font-family:var(--serif);font-weight:400;color:var(--d)}nav{position:sticky;top:0;z-index:9;background:var(--p);border-bottom:1px solid var(--i);display:flex;justify-content:space-between;padding:10px 24px}.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--s);margin-right:6px}.w{max-width:1080px;margin:0 auto;padding:0 24px}.hero{background:linear-gradient(var(--p),var(--m))}.hero .w{display:grid;grid-template-columns:1fr 1fr;gap:40px;padding:56px 24px;align-items:center}h1{font-weight:900;font-size:clamp(42px,7vw,80px);line-height:.95;letter-spacing:-.035em;margin:14px 0 22px}.fi{border-top:1.5px solid var(--i);padding-top:10px;font:13px/1.6 var(--mono)}.pl{margin:0;border:1.5px solid var(--i);box-shadow:6px 6px 0 var(--d);background:var(--p) repeating-linear-gradient(0deg,rgba(0,86,158,.1) 0 1px,transparent 1px 64px),repeating-linear-gradient(90deg,rgba(0,86,158,.1) 0 1px,transparent 1px 64px)}.pl svg{display:block;width:100%;height:auto}section{padding:56px 0;border-top:1px solid var(--l)}.c{display:grid;grid-template-columns:180px 1fr;gap:40px}.pr{max-width:68ch}h2{font-size:clamp(26px,4vw,36px);letter-spacing:-.02em;margin:0 0 20px}.core{background:var(--m);border:1.5px solid var(--i);padding:28px 32px;font-size:clamp(20px,2.6vw,25px);line-height:1.35}.win{border:2px solid var(--i);box-shadow:6px 6px 0 var(--d);transition:transform .2s var(--e),box-shadow .2s var(--e)}.win:hover{transform:translate(-2px,-2px);box-shadow:8px 8px 0 var(--d)}.bar{display:flex;gap:8px;align-items:center;height:28px;padding:0 8px;border-bottom:2px solid var(--i);font:12px var(--mono);text-transform:uppercase}.bar i{flex:1;height:12px;background:repeating-linear-gradient(var(--i) 0 2px,transparent 2px 4px)}.bd{padding:20px}.inv .bd{background:var(--i);color:var(--p)}.duo,.fl{display:grid;gap:24px}.duo{grid-template-columns:1fr 1fr}.fl{grid-template-columns:repeat(3,1fr)}.fl>div{border:1.5px solid var(--i);padding:22px}.n{font:900 52px/1 var(--sans);color:var(--m);-webkit-text-stroke:1.5px var(--d)}.log{font:14px/1.7 var(--mono)}footer{background:var(--i);color:var(--p);padding:40px 0;font:500 12px var(--mono);letter-spacing:.12em;text-transform:uppercase}footer b{color:var(--s)}@keyframes up{from{opacity:0;transform:translateY(16px)}}@keyframes dr{to{stroke-dashoffset:0}}@keyframes fd{from{opacity:0}}@keyframes pu{50%{transform:scale(1.7);opacity:.45}}.hero .lb,h1,.fi{animation:up .8s var(--e) both}h1{animation-delay:.12s}.fi{animation-delay:.24s}.pl{animation:fd .6s .2s both}.pl svg :is(path,line,circle,rect,polyline,ellipse):not([stroke-dasharray]){stroke-dasharray:1200;stroke-dashoffset:1200;animation:dr 2.6s .3s var(--e) forwards}.pl svg text{animation:fd .6s 1.6s both}.sp,.dot{transform-box:fill-box;transform-origin:center;animation:pu 2.4s 2.8s ease-in-out infinite}.dot{animation-delay:0s}@supports(animation-timeline:view()){section>.w{animation:up linear both;animation-timeline:view();animation-range:entry 0% entry 40%}.g :is(line,path){stroke-dasharray:400;stroke-dashoffset:400;animation:dr linear both;animation-timeline:view();animation-range:entry 10% cover 40%}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}@media(max-width:820px){.hero .w,.duo,.c,.fl{grid-template-columns:1fr}}.dek{font-size:20px;line-height:1.45;max-width:34ch;margin:0 0 20px}.ar{max-width:760px}.ar p{max-width:68ch}.ar h2{margin-top:48px}.ar h3{font-size:20px;margin:28px 0 8px}.pull{margin:40px 0;padding:24px 28px;background:var(--m);border:1.5px solid var(--i);font-size:clamp(20px,2.6vw,25px);line-height:1.35}.tldr{margin:0 0 40px;padding:20px 24px;border-left:3px solid var(--d);background:var(--m);font-size:18px}.faq{margin-top:56px;border-top:1.5px solid var(--i);padding-top:8px}</style>
+</head>
+<body>
+<nav><span class="lb">WANTALYZE // LAB NOTES</span><span class="lb"><b class="dot"></b>BLOG · 06.15°N 75.37°W</span></nav>
+<header class="hero"><div class="w">
+<div>
+<p class="lb">[ LAB NOTES ] // IA antigua y futuristas</p>
+<h1>El álgebra que <em>preguntaba</em></h1>
+<p class="dek">En 1964, un programa del MIT leía problemas de álgebra escritos en inglés. Cuando no le alcanzaban los datos, hacía algo poco común: los pedía.</p>
+</div>
+<figure class="pl"><svg viewBox="0 0 480 380" fill="none" stroke="#00569E" stroke-width="1.5" font-family="ui-monospace,Menlo,monospace" role="img" aria-label="Esquema del recorrido de STUDENT: un enunciado en inglés restringido se parte en oraciones núcleo, se convierte en ecuaciones simultáneas y llega a una decisión; si hay solución da la respuesta, si no, pregunta al usuario qué relación falta.">
+<rect x="20" y="20" width="260" height="70" stroke="#111827"/>
+<text x="30" y="38" font-size="10" fill="#00569E" stroke="none">01 ENUNCIADO · INGLÉS RESTRINGIDO</text>
+<line x1="30" y1="54" x2="250" y2="54"/>
+<line x1="30" y1="66" x2="220" y2="66"/>
+<line x1="30" y1="78" x2="180" y2="78"/>
+<path d="M150 90 V116 M144 110 L150 116 L156 110"/>
+<rect x="20" y="120" width="80" height="34"/>
+<rect x="110" y="120" width="80" height="34"/>
+<rect x="200" y="120" width="80" height="34"/>
+<text x="50" y="141" font-size="11" fill="#111827" stroke="none">K1</text>
+<text x="140" y="141" font-size="11" fill="#111827" stroke="none">K2</text>
+<text x="230" y="141" font-size="11" fill="#111827" stroke="none">K3</text>
+<text x="20" y="170" font-size="10" fill="#00569E" stroke="none">02 ORACIONES NÚCLEO</text>
+<path d="M150 176 V196 M144 190 L150 196 L156 190"/>
+<rect x="20" y="198" width="260" height="62" stroke="#111827"/>
+<text x="30" y="216" font-size="10" fill="#00569E" stroke="none">03 ECUACIONES SIMULTÁNEAS</text>
+<text x="30" y="236" font-size="12" fill="#111827" stroke="none">c = 2(0.2a)^2</text>
+<text x="30" y="252" font-size="12" fill="#111827" stroke="none">a = 45</text>
+<path d="M280 229 H318 M312 223 L318 229 L312 235"/>
+<path d="M360 199 L400 229 L360 259 L320 229 Z" stroke="#111827"/>
+<text x="332" y="233" font-size="9" fill="#111827" stroke="none">SOLUCIÓN</text>
+<path d="M400 229 H425 V84 M419 90 L425 84 L431 90"/>
+<rect x="380" y="30" width="90" height="52"/>
+<text x="388" y="52" font-size="9" fill="#00569E" stroke="none">SÍ: RESPUESTA</text>
+<text x="388" y="70" font-size="12" fill="#111827" stroke="none">c = 162</text>
+<path d="M360 259 V298 M354 292 L360 298 L366 292"/>
+<rect x="290" y="300" width="180" height="52" stroke="#111827"/>
+<text x="300" y="320" font-size="9" fill="#00569E" stroke="none">NO: PREGUNTA AL USUARIO</text>
+<text x="300" y="338" font-size="10" fill="#111827" stroke="none">qué relación falta</text>
+<circle class="sp" cx="458" cy="314" r="5" fill="#00B5F8" stroke="#00B5F8"/>
+<path d="M20 296 V336 M280 296 V336 M20 324 H280" stroke="#111827" stroke-width="1"/>
+<text x="92" y="318" font-size="10" fill="#111827" stroke="none">LISP · MIT · 1964</text>
+<text x="20" y="372" font-size="9" fill="#00569E" stroke="none">ESQUEMA ILUSTRATIVO · NO REPRODUCE EL CÓDIGO ORIGINAL</text>
+</svg></figure>
+</div></header>
+<section><div class="w ar">
+<p class="tldr"><strong>En esta nota:</strong> STUDENT fue un programa escrito en LISP por Daniel G. Bobrow para su tesis doctoral en el MIT (1964), dirigida por Marvin Minsky. Resolvía problemas de álgebra redactados en un inglés restringido traduciéndolos a ecuaciones. Su lección vigente: un sistema que estructura bien lo que lee sabe qué le falta y puede pedirlo en vez de inventarlo.</p>
+
+<h2>Un programa que leía <em>problemas</em></h2>
+<p>A comienzos de los años sesenta, el Proyecto MAC del MIT reunía a investigadores que querían que las computadoras dejaran de ser máquinas de tarjetas perforadas y se volvieran interlocutoras. Daniel G. Bobrow, que hacía su doctorado en el Departamento de Matemáticas bajo la dirección de Marvin Minsky, eligió un terreno pequeño y concreto: los problemas de álgebra de los libros escolares.</p>
+<p>Su tesis, <i>Natural Language Input for a Computer Problem Solving System</i>, presentó en 1964 un programa llamado STUDENT. Recibía un enunciado en inglés, por ejemplo uno sobre cuántos clientes consigue alguien según cuántos anuncios publica, y devolvía la respuesta también en inglés. No entendía todo el idioma, sino un subconjunto que Bobrow describió como restringido pero cómodo.</p>
+<p>El método era de una elegancia práctica. STUDENT partía el texto en oraciones núcleo, reconocía giros como «es», «veces» o «por ciento de», y convertía cada oración en una ecuación. Después resolvía el sistema de ecuaciones simultáneas. Para lo que el enunciado daba por sabido, como equivalencias de unidades, consultaba un pequeño almacén de conocimiento general.</p>
+<p>Lo más notable aparece cuando el programa no podía terminar. Si el sistema quedaba incompleto, STUDENT pedía más información al usuario e indicaba de qué clase era el dato que le faltaba. Y cuando usaba conocimiento general o elegía una interpretación ante una frase ambigua, lo decía. La transparencia no era un adorno: era parte del diseño.</p>
+
+<h2>Qué muestra la <em>lámina</em></h2>
+<p>El esquema sigue el recorrido del programa de arriba abajo: el enunciado, su descomposición en oraciones núcleo, el sistema de ecuaciones y un rombo de decisión. Si hay solución, sale la respuesta; si no, la flecha lleva a una caja que pregunta al usuario qué relación falta. Es una ilustración del flujo descrito en la tesis, no una copia del código original.</p>
+
+<p class="pull">Un sistema que convierte palabras en una estructura precisa sabe con exactitud qué le falta. La honestidad no se le añade después: sale de la estructura.</p>
+
+<h2>El puente con la <em>IA</em> de hoy</h2>
+<p>STUDENT leía mal el lenguaje y razonaba bien sobre lo que lograba leer. Los modelos de lenguaje actuales invierten esa relación: entienden textos desordenados con una soltura que en 1964 era impensable, pero ante un dato ausente tienden a completarlo con algo plausible. La investigación reciente sobre preguntas aclaratorias, como el banco de pruebas QuestBench (2025), estudia justamente si los modelos saben identificar la información mínima que necesitan.</p>
+<p>La idea de Bobrow sugiere un reparto de trabajo: que el lenguaje lo interprete quien mejor lo hace y que la decisión de si hay o no respuesta la tome una estructura verificable. Así, la pregunta al usuario deja de ser una cortesía y pasa a ser una consecuencia lógica.</p>
+
+<h2>¿Qué fue STUDENT, el programa de Daniel Bobrow?</h2>
+<p>STUDENT fue uno de los primeros programas de inteligencia artificial capaces de procesar lenguaje natural para resolver un problema. Daniel G. Bobrow lo escribió en LISP como tesis doctoral en el MIT en 1964, y resolvía problemas de álgebra de nivel escolar escritos en un inglés restringido, traduciéndolos a ecuaciones.</p>
+<p>Se le cita a menudo como un hito temprano del procesamiento de lenguaje natural. Su versión fue recogida en la antología <i>Semantic Information Processing</i>, editada por Marvin Minsky en 1968, y décadas después Peter Norvig y Brian Harvey lo reconstruyeron en libros de programación.</p>
+
+<h2>¿Cómo evitar que un software a medida invente datos que el usuario no dio?</h2>
+<p>El primer paso es decidir qué datos necesita cada resultado y escribirlo de forma explícita: qué entra, qué se calcula y qué depende de qué. Cuando esas relaciones están definidas, el sistema puede comprobar antes de responder si tiene todo lo necesario, en lugar de rellenar huecos con suposiciones.</p>
+<p>El segundo paso es tratar la falta de información como un estado normal del flujo, no como un error. Un buen diseño pide el dato que falta con una pregunta concreta y, cuando asume algo razonable, lo dice en la respuesta para que la persona pueda corregirlo. Eso se acuerda desde el levantamiento de requisitos con el cliente.</p>
+
+<h2>Ecos <em>actuales</em></h2>
+<p>La pregunta que se hizo Bobrow sigue abierta en la investigación. Trabajos como QuestBench, presentado en NeurIPS 2025, formalizan los problemas incompletos como sistemas de restricciones a los que les falta una variable y miden si los modelos saben cuál preguntar.</p>
+
+<h2>Lo que nos <em>llevamos</em></h2>
+<p>Un producto digital confiable no es el que siempre responde, sino el que distingue cuándo puede responder. Esa distinción no se logra con instrucciones de buena conducta, sino con una estructura que haga visible lo que falta.</p>
+<p>Quien construye software puede aplicar la lección sin tocar un modelo de lenguaje: definir las dependencias de cada dato, preguntar lo mínimo y declarar los supuestos. Es un diseño de 1964 que sigue siendo moderno.</p>
+
+<div class="faq">
+<h2>Preguntas frecuentes</h2>
+<h3>¿En qué lenguaje se programó STUDENT?</h3>
+<p>STUDENT se programó en LISP, el lenguaje creado por John McCarthy que dominó la investigación en inteligencia artificial durante décadas. Daniel Bobrow lo desarrolló en el MIT como parte del Proyecto MAC.</p>
+<h3>¿Qué hacía STUDENT cuando un problema no tenía datos suficientes?</h3>
+<p>Cuando las ecuaciones de un problema no bastaban para hallar la respuesta, STUDENT pedía más información al usuario e indicaba qué tipo de dato necesitaba. Además, avisaba cuando usaba conocimiento general o elegía una interpretación ante una frase ambigua.</p>
+<h3>¿Quién dirigió la tesis de Daniel Bobrow sobre STUDENT?</h3>
+<p>La tesis doctoral de Daniel Bobrow sobre STUDENT fue dirigida por Marvin Minsky en el MIT. Se presentó en 1964 en el Departamento de Matemáticas.</p>
+</div>
+
+<h2>Para leer más</h2>
+<p>Peter Norvig, <i>Paradigms of Artificial Intelligence Programming</i> (1992), capítulo 7, donde reconstruye STUDENT en Common Lisp.<br>
+Marvin Minsky (ed.), <i>Semantic Information Processing</i> (MIT Press, 1968), con el trabajo de Bobrow y otros sistemas de su época.</p>
+
+<h2>Fuentes</h2>
+<p><a href="https://dspace.mit.edu/handle/1721.1/6903">Natural Language Input for a Computer Problem Solving System, Daniel G. Bobrow, MIT AI Lab, AITR-219, 1964</a><br>
+<a href="https://dspace.mit.edu/handle/1721.1/145210">Tesis de Ph. D., Daniel G. Bobrow, Departamento de Matemáticas del MIT, 1964</a><br>
+<a href="https://www.cs.berkeley.edu/~bh/v3ch6/ai.html">Computer Science Logo Style, vol. 3, cap. 6, Brian Harvey, UC Berkeley, 1997</a><br>
+<a href="https://arxiv.org/abs/2503.22674">QuestBench, Belinda Z. Li, Been Kim y Zi Wang, arXiv / NeurIPS, 2025</a></p>
+</div></section>
+<footer><div class="w">Want it. Analyze it. Build it<b>.</b> · Wantalyze Lab Notes · Serie Biblioteca Vintage 042</div></footer>
+</body>
+</html>

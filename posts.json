@@ -1,5 +1,13 @@
 [
   {
+    "numero": "042",
+    "titulo": "El álgebra que preguntaba",
+    "slug": "el-algebra-que-preguntaba",
+    "ruta": "posts/042-el-algebra-que-preguntaba/",
+    "miniatura": "posts/042-el-algebra-que-preguntaba/miniatura.png",
+    "fecha": "2026-12-20"
+  },
+  {
     "numero": "041",
     "titulo": "Los relojes de Hora",
     "slug": "los-relojes-de-hora",
