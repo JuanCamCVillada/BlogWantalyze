@@ -1,5 +1,13 @@
 [
   {
+    "numero": "043",
+    "titulo": "Diez tablas para no mezclar",
+    "slug": "diez-tablas-para-no-mezclar",
+    "ruta": "posts/043-diez-tablas-para-no-mezclar/",
+    "miniatura": "posts/043-diez-tablas-para-no-mezclar/miniatura.png",
+    "fecha": "2026-12-21"
+  },
+  {
     "numero": "042",
     "titulo": "El álgebra que preguntaba",
     "slug": "el-algebra-que-preguntaba",
