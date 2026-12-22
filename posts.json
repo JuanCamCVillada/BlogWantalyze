@@ -1,5 +1,13 @@
 [
   {
+    "numero": "044",
+    "titulo": "Sesenta y cinco miradas",
+    "slug": "sesenta-y-cinco-miradas",
+    "ruta": "posts/044-sesenta-y-cinco-miradas/",
+    "miniatura": "posts/044-sesenta-y-cinco-miradas/miniatura.png",
+    "fecha": "2026-12-22"
+  },
+  {
     "numero": "043",
     "titulo": "Diez tablas para no mezclar",
     "slug": "diez-tablas-para-no-mezclar",
