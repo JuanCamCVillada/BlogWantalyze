@@ -1,5 +1,13 @@
 [
   {
+    "numero": "045",
+    "titulo": "El arte de juzgar",
+    "slug": "el-arte-de-juzgar",
+    "ruta": "posts/045-el-arte-de-juzgar/",
+    "miniatura": "posts/045-el-arte-de-juzgar/miniatura.png",
+    "fecha": "2026-12-23"
+  },
+  {
     "numero": "044",
     "titulo": "Sesenta y cinco miradas",
     "slug": "sesenta-y-cinco-miradas",
