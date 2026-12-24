@@ -1,5 +1,13 @@
 [
   {
+    "numero": "046",
+    "titulo": "El árbol que deduce",
+    "slug": "el-arbol-que-deduce",
+    "ruta": "posts/046-el-arbol-que-deduce/",
+    "miniatura": "posts/046-el-arbol-que-deduce/miniatura.png",
+    "fecha": "2026-12-24"
+  },
+  {
     "numero": "045",
     "titulo": "El arte de juzgar",
     "slug": "el-arte-de-juzgar",

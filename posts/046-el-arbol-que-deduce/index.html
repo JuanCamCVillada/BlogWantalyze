@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>El árbol que deduce: SAD SAM y la memoria inferencial · Wantalyze</title>
+<meta name="description" content="SAD SAM, el programa de Robert K. Lindsay (Carnegie Tech, c. 1960), leía frases en Basic English y deducía parentescos que nadie le había dicho.">
+<meta property="og:title" content="El árbol que deduce: SAD SAM y la memoria inferencial">
+<meta property="og:description" content="SAD SAM, el programa de Robert K. Lindsay (Carnegie Tech, c. 1960), leía frases en Basic English y deducía parentescos que nadie le había dicho.">
+<meta property="og:image" content="miniatura.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&family=Instrument+Serif:ital@1&family=JetBrains+Mono&display=swap" rel="stylesheet">
+<style>:root{--p:#F9FEFD;--l:#E5E7EB;--i:#111827;--d:#00569E;--s:#00B5F8;--g:#62CFFE;--m:#E0F1FF;--e:cubic-bezier(.2,.8,.2,1);--sans:-apple-system,BlinkMacSystemFont,Inter,system-ui,sans-serif;--mono:ui-monospace,"JetBrains Mono",Menlo,monospace;--serif:"Instrument Serif",Georgia,serif}*{box-sizing:border-box}body{margin:0;background:var(--p);color:var(--i);font:17px/1.6 var(--sans)}a{color:var(--d)}.lb{font:500 11px/1.3 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--d)}em{font-family:var(--serif);font-weight:400;color:var(--d)}nav{position:sticky;top:0;z-index:9;background:var(--p);border-bottom:1px solid var(--i);display:flex;justify-content:space-between;padding:10px 24px}.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--s);margin-right:6px}.w{max-width:1080px;margin:0 auto;padding:0 24px}.hero{background:linear-gradient(var(--p),var(--m))}.hero .w{display:grid;grid-template-columns:1fr 1fr;gap:40px;padding:56px 24px;align-items:center}h1{font-weight:900;font-size:clamp(42px,7vw,80px);line-height:.95;letter-spacing:-.035em;margin:14px 0 22px}.fi{border-top:1.5px solid var(--i);padding-top:10px;font:13px/1.6 var(--mono)}.pl{margin:0;border:1.5px solid var(--i);box-shadow:6px 6px 0 var(--d);background:var(--p) repeating-linear-gradient(0deg,rgba(0,86,158,.1) 0 1px,transparent 1px 64px),repeating-linear-gradient(90deg,rgba(0,86,158,.1) 0 1px,transparent 1px 64px)}.pl svg{display:block;width:100%;height:auto}section{padding:56px 0;border-top:1px solid var(--l)}.c{display:grid;grid-template-columns:180px 1fr;gap:40px}.pr{max-width:68ch}h2{font-size:clamp(26px,4vw,36px);letter-spacing:-.02em;margin:0 0 20px}.core{background:var(--m);border:1.5px solid var(--i);padding:28px 32px;font-size:clamp(20px,2.6vw,25px);line-height:1.35}.win{border:2px solid var(--i);box-shadow:6px 6px 0 var(--d);transition:transform .2s var(--e),box-shadow .2s var(--e)}.win:hover{transform:translate(-2px,-2px);box-shadow:8px 8px 0 var(--d)}.bar{display:flex;gap:8px;align-items:center;height:28px;padding:0 8px;border-bottom:2px solid var(--i);font:12px var(--mono);text-transform:uppercase}.bar i{flex:1;height:12px;background:repeating-linear-gradient(var(--i) 0 2px,transparent 2px 4px)}.bd{padding:20px}.inv .bd{background:var(--i);color:var(--p)}.duo,.fl{display:grid;gap:24px}.duo{grid-template-columns:1fr 1fr}.fl{grid-template-columns:repeat(3,1fr)}.fl>div{border:1.5px solid var(--i);padding:22px}.n{font:900 52px/1 var(--sans);color:var(--m);-webkit-text-stroke:1.5px var(--d)}.log{font:14px/1.7 var(--mono)}footer{background:var(--i);color:var(--p);padding:40px 0;font:500 12px var(--mono);letter-spacing:.12em;text-transform:uppercase}footer b{color:var(--s)}@keyframes up{from{opacity:0;transform:translateY(16px)}}@keyframes dr{to{stroke-dashoffset:0}}@keyframes fd{from{opacity:0}}@keyframes pu{50%{transform:scale(1.7);opacity:.45}}.hero .lb,h1,.fi{animation:up .8s var(--e) both}h1{animation-delay:.12s}.fi{animation-delay:.24s}.pl{animation:fd .6s .2s both}.pl svg :is(path,line,circle,rect,polyline,ellipse):not([stroke-dasharray]){stroke-dasharray:1200;stroke-dashoffset:1200;animation:dr 2.6s .3s var(--e) forwards}.pl svg text{animation:fd .6s 1.6s both}.sp,.dot{transform-box:fill-box;transform-origin:center;animation:pu 2.4s 2.8s ease-in-out infinite}.dot{animation-delay:0s}@supports(animation-timeline:view()){section>.w{animation:up linear both;animation-timeline:view();animation-range:entry 0% entry 40%}.g :is(line,path){stroke-dasharray:400;stroke-dashoffset:400;animation:dr linear both;animation-timeline:view();animation-range:entry 10% cover 40%}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}@media(max-width:820px){.hero .w,.duo,.c,.fl{grid-template-columns:1fr}}.dek{font-size:20px;line-height:1.45;max-width:34ch;margin:0 0 20px}.ar{max-width:760px}.ar p{max-width:68ch}.ar h2{margin-top:48px}.ar h3{font-size:20px;margin:28px 0 8px}.pull{margin:40px 0;padding:24px 28px;background:var(--m);border:1.5px solid var(--i);font-size:clamp(20px,2.6vw,25px);line-height:1.35}.tldr{margin:0 0 40px;padding:20px 24px;border-left:3px solid var(--d);background:var(--m);font-size:18px}.faq{margin-top:56px;border-top:1.5px solid var(--i);padding-top:8px}</style>
+</head><body>
+<nav><span class="lb">WANTALYZE // LAB NOTES</span><span class="lb"><b class="dot"></b>BLOG · 06.15°N 75.37°W</span></nav>
+<header class="hero"><div class="w"><div>
+<p class="lb">[ LAB NOTES ] // IA antigua y futuristas</p>
+<h1>El árbol que <em>deduce</em></h1>
+<p class="dek">Hacia 1960, un programa leía frases sobre familias y respondía preguntas que nadie le había contestado. Su secreto no estaba en leer mejor, sino en dónde guardaba lo leído.</p>
+</div>
+<figure class="pl"><svg role="img" aria-label="Esquema ilustrativo de SAD SAM: tres frases en Basic English pasan por un parser y se ubican en un árbol familiar donde la relación entre John y Mary aparece como inferida, no dicha." viewBox="0 0 480 340" xmlns="http://www.w3.org/2000/svg" font-family="ui-monospace,JetBrains Mono,Menlo,monospace">
+<text x="16" y="36" font-size="10" fill="#00569E" letter-spacing="1">SAD · ENTRADA EN BASIC ENGLISH</text>
+<rect x="16" y="48" width="172" height="92" fill="none" stroke="#111827" stroke-width="1.5"/>
+<text x="26" y="74" font-size="9.5" fill="#111827">TOM IS BROTHER OF MARY.</text>
+<text x="26" y="94" font-size="9.5" fill="#111827">JOHN IS FATHER OF TOM.</text>
+<text x="26" y="114" font-size="9.5" fill="#111827">WHO IS FATHER OF MARY?</text>
+<text x="194" y="84" font-size="8" fill="#00569E">PARSER</text>
+<line x1="188" y1="94" x2="236" y2="94" stroke="#111827" stroke-width="1.5"/>
+<polyline points="228,88 236,94 228,100" fill="none" stroke="#111827" stroke-width="1.5"/>
+<text x="250" y="24" font-size="10" fill="#00569E" letter-spacing="1">SAM · ÁRBOL FAMILIAR</text>
+<text x="300" y="50" font-size="9" fill="#111827" text-anchor="middle">JOHN</text>
+<text x="420" y="50" font-size="9" fill="#111827" text-anchor="middle">MADRE ?</text>
+<circle cx="300" cy="74" r="16" fill="none" stroke="#00569E" stroke-width="1.5"/>
+<circle cx="420" cy="74" r="16" fill="none" stroke="#00569E" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="316" y1="74" x2="404" y2="74" stroke="#111827" stroke-width="1.5"/>
+<line x1="360" y1="74" x2="360" y2="130" stroke="#111827" stroke-width="1.5"/>
+<line x1="300" y1="130" x2="420" y2="130" stroke="#111827" stroke-width="1.5"/>
+<line x1="300" y1="130" x2="300" y2="166" stroke="#111827" stroke-width="1.5"/>
+<line x1="420" y1="130" x2="420" y2="166" stroke="#111827" stroke-width="1.5"/>
+<circle cx="300" cy="182" r="16" fill="none" stroke="#00569E" stroke-width="1.5"/>
+<circle cx="420" cy="182" r="16" fill="none" stroke="#00569E" stroke-width="1.5"/>
+<text x="300" y="214" font-size="9" fill="#111827" text-anchor="middle">TOM</text>
+<text x="420" y="214" font-size="9" fill="#111827" text-anchor="middle">MARY</text>
+<path d="M286 82 C230 170 330 250 406 194" fill="none" stroke="#00569E" stroke-width="1.5" stroke-dasharray="5 5"/>
+<text x="318" y="252" font-size="9" fill="#00569E">INFERIDA · NO DICHA</text>
+<circle class="sp" cx="406" cy="194" r="5" fill="#00B5F8"/>
+<g class="x">
+<text x="16" y="180" font-size="9" fill="#00569E">LISTAS IPL-V</text>
+<rect x="16" y="190" width="48" height="24" fill="none" stroke="#111827" stroke-width="1.5"/>
+<rect x="84" y="190" width="48" height="24" fill="none" stroke="#111827" stroke-width="1.5"/>
+<rect x="152" y="190" width="48" height="24" fill="none" stroke="#111827" stroke-width="1.5"/>
+<line x1="64" y1="202" x2="84" y2="202" stroke="#111827" stroke-width="1.5"/>
+<line x1="132" y1="202" x2="152" y2="202" stroke="#111827" stroke-width="1.5"/>
+<path d="M16 294V306M16 300H464M464 294V306" fill="none" stroke="#111827" stroke-width="1"/>
+<text x="464" y="320" font-size="9" fill="#111827" text-anchor="end">IPL-V · CARNEGIE TECH · c. 1960</text>
+</g>
+<text x="16" y="336" font-size="8" fill="#00569E">FIG. 1 · ESQUEMA ILUSTRATIVO, NO ES EL DIAGRAMA ORIGINAL</text>
+</svg></figure>
+</div></header>
+<section><div class="w ar">
+<p class="tldr"><strong>En esta nota:</strong> SAD SAM fue un programa escrito por Robert K. Lindsay en el Carnegie Institute of Technology hacia 1960, descrito en su tesis doctoral de 1961 y en la antología <i>Computers and Thought</i> (1963). Leía frases en Basic English, extraía solo relaciones de parentesco y las colocaba en un árbol familiar que permitía deducir hechos no dichos. La lección vigente: comprender exige una estructura que haga explícitas las inferencias.</p>
+
+<h2>Un lector que solo quería <em>parientes</em></h2>
+<p>A finales de los años cincuenta, Pittsburgh era uno de los pocos lugares del mundo donde se programaba algo parecido a la inteligencia artificial. En el Carnegie Institute of Technology, el grupo de Allen Newell y Herbert Simon había creado IPL-V, un lenguaje de listas pensado para que un programa manipulara símbolos en vez de números. Allí, un estudiante de doctorado llamado Robert K. Lindsay escribió un programa con un nombre casi de tira cómica: SAD SAM.</p>
+<p>Las siglas escondían dos piezas. SAD, el Sentence Appraiser and Diagrammer, leía frases sencillas y las diagramaba gramaticalmente. SAM, la Semantic Analyzing Machine, recibía esos diagramas y buscaba en ellos una sola clase de significado: quién es padre, madre, hermano o hija de quién. El vocabulario de entrada no era el inglés completo, sino Basic English, la versión de unas 850 palabras que el lingüista C. K. Ogden había propuesto en 1930.</p>
+<p>La decisión más interesante de Lindsay fue lo que su programa descartaba. Si una frase contaba que Tom, hermano de Mary, se fue de viaje, SAM registraba que Tom y Mary compartían padres y dejaba el viaje fuera. No era una limitación accidental: el programa estaba hecho para entender bien un territorio pequeño antes que entender mal uno grande.</p>
+<p>Lindsay presentó el trabajo como tesis doctoral en mayo de 1961, con el título «Toward the Development of a Machine Which Comprehends». Dos años después, una versión condensada, «Inferential Memory as the Basis of Machines Which Understand Natural Language», entró en <i>Computers and Thought</i>, la antología editada por Edward Feigenbaum y Julian Feldman que reunió los textos fundacionales del campo.</p>
+<p>Su argumento central sigue sonando actual. Una máquina con memoria finita no puede almacenar cada consecuencia de lo que lee; necesita guardar la información en una forma cuya propia estructura contenga las implicaciones. En el árbol familiar, nadie tiene que escribir «John es el padre de Mary»: basta con que Tom sea hermano de Mary y John padre de Tom para que la respuesta esté ahí, esperando a que alguien recorra las ramas.</p>
+
+<h2>Lo que muestra la <em>lámina</em></h2>
+<p>El esquema de arriba es una reconstrucción ilustrativa, no un diagrama original. A la izquierda, tres frases en Basic English entran al analizador. A la derecha, el árbol: John y una madre aún desconocida en la parte superior, Tom y Mary como hermanos abajo. La línea punteada que une a John con Mary es la relación que ninguna frase afirmó y que el árbol, sin embargo, contiene. Abajo, una cadena de celdas recuerda que todo vivía en listas enlazadas de IPL-V.</p>
+<div class="pull">Entender no es guardar frases, sino ubicarlas en una estructura que ya sabe deducir.</div>
+
+<h2>El puente con la <em>IA</em> de hoy</h2>
+<p>Los modelos de lenguaje actuales hacen sin esfuerzo el trabajo de SAD: leen texto libre, en cualquier registro, sin vocabulario cerrado. También deducen. La diferencia es que sus deducciones quedan mezcladas con lo que leyeron, y desde fuera cuesta saber qué fue afirmado por una fuente y qué fue completado por el modelo.</p>
+<p>La propuesta de Lindsay ofrece una forma de pensar ese problema. Separar la lectura de la estructura que razona permite marcar cada conclusión como dicha o inferida, y rastrear la cadena que la produjo. Es la misma intuición que hoy impulsa a combinar modelos de lenguaje con grafos de conocimiento o reglas explícitas.</p>
+
+<h2>¿Qué fue SAD SAM de Robert K. Lindsay?</h2>
+<p>SAD SAM fue uno de los primeros programas de comprensión del lenguaje natural. Robert K. Lindsay lo escribió en IPL-V en el Carnegie Institute of Technology hacia 1960 como parte de su doctorado. Aceptaba frases simples en Basic English, las analizaba sintácticamente y extraía las relaciones de parentesco, que almacenaba en un árbol familiar representado como listas jerárquicas.</p>
+<p>Su aporte fue mostrar que la manera de almacenar la información determina lo que una máquina puede deducir. Daniel Bobrow lo citó en 1964 como antecedente de STUDENT, su programa que resolvía problemas de álgebra planteados en inglés.</p>
+
+<h2>¿Cómo se distingue lo que un cliente dijo de lo que el equipo supuso al levantar requisitos?</h2>
+<p>En cualquier proyecto de software a medida, las entrevistas iniciales producen dos tipos de información: afirmaciones explícitas del cliente y conclusiones que el equipo saca al combinarlas. Una práctica útil es registrar cada requisito con su fuente (quién lo dijo y dónde) y marcar aparte los que son deducciones, para convertir estos últimos en preguntas de confirmación antes de diseñar.</p>
+<p>Las herramientas de IA aceleran mucho la lectura de transcripciones y notas, pero conviene pedirles que citen el fragmento literal en que se apoya cada punto. Así, el documento de requisitos se puede auditar, y las suposiciones no se cuelan en el código como si fueran hechos acordados.</p>
+
+<h2>Ecos <em>actuales</em></h2>
+<p>La idea de deducir relaciones a partir de conversaciones sueltas reaparece hoy en herramientas comerciales que reconstruyen organigramas a partir de correos y llamadas, y en guías de ventas que recomiendan señalar qué líneas de reporte están confirmadas y cuáles son inferidas. La distinción de Lindsay entre lo dicho y lo implicado sigue en el centro.</p>
+
+<h2>Lo que nos <em>llevamos</em></h2>
+<p>SAD SAM recuerda que acotar no es renunciar. Un sistema que elige con claridad qué ignorar puede razonar bien sobre lo que conserva, y esa claridad suele valer más que la amplitud. En productos digitales, decidir qué datos no entran es tan importante como decidir cuáles sí.</p>
+<p>También recuerda que una inferencia sin rastro es una opinión. Cuando un sistema deduce algo, quien lo usa merece saber de dónde salió. Diseñar para esa trazabilidad desde el principio es más barato que reconstruirla cuando alguien pregunta por qué el sistema dijo lo que dijo.</p>
+
+<div class="faq">
+<h2>Preguntas frecuentes</h2>
+<h3>¿En qué lenguaje se programó SAD SAM?</h3>
+<p>SAD SAM se programó en IPL-V, el lenguaje de procesamiento de listas creado por Newell, Shaw y Simon. IPL-V permitía representar el árbol familiar de SAD SAM como una jerarquía de listas enlazadas.</p>
+<h3>¿Por qué SAD SAM usaba Basic English?</h3>
+<p>SAD SAM usaba Basic English, el vocabulario reducido de unas 850 palabras propuesto por C. K. Ogden en 1930, porque limitaba la gramática y el léxico a algo manejable para un analizador de 1960. Esa restricción permitió a Robert K. Lindsay concentrarse en el problema del significado.</p>
+<h3>¿Qué es la memoria inferencial según Robert K. Lindsay?</h3>
+<p>Para Robert K. Lindsay, la memoria inferencial es una forma de almacenar información en la que la estructura misma contiene las implicaciones de lo almacenado. En lugar de guardar cada hecho deducible, la memoria inferencial guarda una estructura, como un árbol familiar, desde la cual esos hechos se obtienen al recorrerla.</p>
+</div>
+
+<h2>Para leer más</h2>
+<p>Bertram Raphael, «SIR: A Computer Program for Semantic Information Retrieval», tesis del MIT (1964).<br>M. Ross Quillian, «Semantic Memory», en <i>Semantic Information Processing</i>, ed. Marvin Minsky (1968).</p>
+<h2>Fuentes</h2>
+<p class="log"><a href="https://aitopics.org/download/classics:6C8CC9EA">Robert K. Lindsay, «Inferential Memory as the Basis of Machines Which Understand Natural Language», Computers and Thought, McGraw-Hill (1963)</a><br>
+<a href="https://aitopics.org/download/aiclassics:89C992A4">Robert K. Lindsay, «Toward the Development of a Machine Which Comprehends», tesis, Carnegie Institute of Technology (1961)</a><br>
+<a href="https://hopl.info/showlanguage2.prx?exp=3359">HOPL, Online Historical Encyclopaedia of Programming Languages, ficha de SAD SAM</a><br>
+<a href="https://aitopics.org/doc/classics:BEC8BF72">Daniel G. Bobrow, «Natural Language Input for a Computer Problem Solving System», MIT (1964)</a></p>
+</div></section>
+<footer><div class="w">Want it. Analyze it. Build it<b>.</b> · Wantalyze Lab Notes · Serie Biblioteca Vintage 046</div></footer>
+</body></html>
