@@ -1,5 +1,13 @@
 [
   {
+    "numero": "047",
+    "titulo": "El papel que se pliega en saber",
+    "slug": "el-papel-que-se-pliega-en-saber",
+    "ruta": "posts/047-el-papel-que-se-pliega-en-saber/",
+    "miniatura": "posts/047-el-papel-que-se-pliega-en-saber/miniatura.png",
+    "fecha": "2026-12-25"
+  },
+  {
     "numero": "046",
     "titulo": "El árbol que deduce",
     "slug": "el-arbol-que-deduce",
