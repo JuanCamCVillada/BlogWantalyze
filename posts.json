@@ -1,5 +1,13 @@
 [
   {
+    "numero": "048",
+    "titulo": "El idioma de las tablas",
+    "slug": "el-idioma-de-las-tablas",
+    "ruta": "posts/048-el-idioma-de-las-tablas/",
+    "miniatura": "posts/048-el-idioma-de-las-tablas/miniatura.png",
+    "fecha": "2026-12-26"
+  },
+  {
     "numero": "047",
     "titulo": "El papel que se pliega en saber",
     "slug": "el-papel-que-se-pliega-en-saber",
