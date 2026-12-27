@@ -1,5 +1,13 @@
 [
   {
+    "numero": "049",
+    "titulo": "Los nervios del gobierno",
+    "slug": "los-nervios-del-gobierno",
+    "ruta": "posts/049-los-nervios-del-gobierno/",
+    "miniatura": "posts/049-los-nervios-del-gobierno/miniatura.png",
+    "fecha": "2026-12-27"
+  },
+  {
     "numero": "048",
     "titulo": "El idioma de las tablas",
     "slug": "el-idioma-de-las-tablas",
