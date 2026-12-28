@@ -1,5 +1,13 @@
 [
   {
+    "numero": "050",
+    "titulo": "El diagrama que dice no",
+    "slug": "el-diagrama-que-dice-no",
+    "ruta": "posts/050-el-diagrama-que-dice-no/",
+    "miniatura": "posts/050-el-diagrama-que-dice-no/miniatura.png",
+    "fecha": "2026-12-28"
+  },
+  {
     "numero": "049",
     "titulo": "Los nervios del gobierno",
     "slug": "los-nervios-del-gobierno",
