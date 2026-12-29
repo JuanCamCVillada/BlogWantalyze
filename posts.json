@@ -1,5 +1,13 @@
 [
   {
+    "numero": "051",
+    "titulo": "La estructura que emerge",
+    "slug": "la-estructura-que-emerge",
+    "ruta": "posts/051-la-estructura-que-emerge/",
+    "miniatura": "posts/051-la-estructura-que-emerge/miniatura.png",
+    "fecha": "2026-12-29"
+  },
+  {
     "numero": "050",
     "titulo": "El diagrama que dice no",
     "slug": "el-diagrama-que-dice-no",
