@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>La regla que gana · Wantalyze</title>
+<meta name="description" content="Pāṇini resolvió hace más de dos milenios cómo decidir entre dos reglas válidas que chocan. Qué dice su metarregla 1.4.2 y qué enseña a quien diseña software.">
+<meta property="og:title" content="La regla que gana: Pāṇini y el arte de desempatar reglas">
+<meta property="og:description" content="Pāṇini resolvió hace más de dos milenios cómo decidir entre dos reglas válidas que chocan. Qué dice su metarregla 1.4.2 y qué enseña a quien diseña software.">
+<meta property="og:image" content="miniatura.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&family=Instrument+Serif:ital@1&family=JetBrains+Mono&display=swap" rel="stylesheet">
+<style>:root{--p:#F9FEFD;--l:#E5E7EB;--i:#111827;--d:#00569E;--s:#00B5F8;--g:#62CFFE;--m:#E0F1FF;--e:cubic-bezier(.2,.8,.2,1);--sans:-apple-system,BlinkMacSystemFont,Inter,system-ui,sans-serif;--mono:ui-monospace,"JetBrains Mono",Menlo,monospace;--serif:"Instrument Serif",Georgia,serif}*{box-sizing:border-box}body{margin:0;background:var(--p);color:var(--i);font:17px/1.6 var(--sans)}a{color:var(--d)}.lb{font:500 11px/1.3 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--d)}em{font-family:var(--serif);font-weight:400;color:var(--d)}nav{position:sticky;top:0;z-index:9;background:var(--p);border-bottom:1px solid var(--i);display:flex;justify-content:space-between;padding:10px 24px}.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--s);margin-right:6px}.w{max-width:1080px;margin:0 auto;padding:0 24px}.hero{background:linear-gradient(var(--p),var(--m))}.hero .w{display:grid;grid-template-columns:1fr 1fr;gap:40px;padding:56px 24px;align-items:center}h1{font-weight:900;font-size:clamp(42px,7vw,80px);line-height:.95;letter-spacing:-.035em;margin:14px 0 22px}.fi{border-top:1.5px solid var(--i);padding-top:10px;font:13px/1.6 var(--mono)}.pl{margin:0;border:1.5px solid var(--i);box-shadow:6px 6px 0 var(--d);background:var(--p) repeating-linear-gradient(0deg,rgba(0,86,158,.1) 0 1px,transparent 1px 64px),repeating-linear-gradient(90deg,rgba(0,86,158,.1) 0 1px,transparent 1px 64px)}.pl svg{display:block;width:100%;height:auto}section{padding:56px 0;border-top:1px solid var(--l)}.c{display:grid;grid-template-columns:180px 1fr;gap:40px}.pr{max-width:68ch}h2{font-size:clamp(26px,4vw,36px);letter-spacing:-.02em;margin:0 0 20px}.core{background:var(--m);border:1.5px solid var(--i);padding:28px 32px;font-size:clamp(20px,2.6vw,25px);line-height:1.35}.win{border:2px solid var(--i);box-shadow:6px 6px 0 var(--d);transition:transform .2s var(--e),box-shadow .2s var(--e)}.win:hover{transform:translate(-2px,-2px);box-shadow:8px 8px 0 var(--d)}.bar{display:flex;gap:8px;align-items:center;height:28px;padding:0 8px;border-bottom:2px solid var(--i);font:12px var(--mono);text-transform:uppercase}.bar i{flex:1;height:12px;background:repeating-linear-gradient(var(--i) 0 2px,transparent 2px 4px)}.bd{padding:20px}.inv .bd{background:var(--i);color:var(--p)}.duo,.fl{display:grid;gap:24px}.duo{grid-template-columns:1fr 1fr}.fl{grid-template-columns:repeat(3,1fr)}.fl>div{border:1.5px solid var(--i);padding:22px}.n{font:900 52px/1 var(--sans);color:var(--m);-webkit-text-stroke:1.5px var(--d)}.log{font:14px/1.7 var(--mono)}footer{background:var(--i);color:var(--p);padding:40px 0;font:500 12px var(--mono);letter-spacing:.12em;text-transform:uppercase}footer b{color:var(--s)}@keyframes up{from{opacity:0;transform:translateY(16px)}}@keyframes dr{to{stroke-dashoffset:0}}@keyframes fd{from{opacity:0}}@keyframes pu{50%{transform:scale(1.7);opacity:.45}}.hero .lb,h1,.fi{animation:up .8s var(--e) both}h1{animation-delay:.12s}.fi{animation-delay:.24s}.pl{animation:fd .6s .2s both}.pl svg :is(path,line,circle,rect,polyline,ellipse):not([stroke-dasharray]){stroke-dasharray:1200;stroke-dashoffset:1200;animation:dr 2.6s .3s var(--e) forwards}.pl svg text{animation:fd .6s 1.6s both}.sp,.dot{transform-box:fill-box;transform-origin:center;animation:pu 2.4s 2.8s ease-in-out infinite}.dot{animation-delay:0s}@supports(animation-timeline:view()){section>.w{animation:up linear both;animation-timeline:view();animation-range:entry 0% entry 40%}.g :is(line,path){stroke-dasharray:400;stroke-dashoffset:400;animation:dr linear both;animation-timeline:view();animation-range:entry 10% cover 40%}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}@media(max-width:820px){.hero .w,.duo,.c,.fl{grid-template-columns:1fr}}.dek{font-size:20px;line-height:1.45;max-width:34ch;margin:0 0 20px}.ar{max-width:760px}.ar p{max-width:68ch}.ar h2{margin-top:48px}.ar h3{font-size:20px;margin:28px 0 8px}.pull{margin:40px 0;padding:24px 28px;background:var(--m);border:1.5px solid var(--i);font-size:clamp(20px,2.6vw,25px);line-height:1.35}.tldr{margin:0 0 40px;padding:20px 24px;border-left:3px solid var(--d);background:var(--m);font-size:18px}.faq{margin-top:56px;border-top:1.5px solid var(--i);padding-top:8px}</style>
+</head>
+<body>
+<nav><span class="lb">WANTALYZE // LAB NOTES</span><span class="lb"><b class="dot"></b>BLOG · 06.15°N 75.37°W</span></nav>
+<header class="hero"><div class="w">
+<div>
+<p class="lb">[ LAB NOTES ] // Lingüística y sistemas de reglas</p>
+<h1>La regla que <em>gana</em></h1>
+<p class="dek">Hace más de dos mil años, un gramático escribió un sistema de reglas tan preciso que todavía se estudia como un algoritmo. Su lección más útil cabe en tres palabras: declara quién gana.</p>
+</div>
+<figure class="pl">
+<svg role="img" aria-label="Diagrama ilustrativo: la combinación vṛkṣa más bhyas activa dos reglas de la Aṣṭādhyāyī, 7.3.102 y 7.3.103; la metarregla 1.4.2 decide el conflicto y sale la forma vṛkṣebhyaḥ, mientras la forma descartada aparece tachada." viewBox="0 0 520 440" xmlns="http://www.w3.org/2000/svg" font-family="ui-monospace,Menlo,monospace" fill="none" stroke-width="1.5">
+<text x="24" y="28" font-size="11" fill="#00569E" letter-spacing="2">AṢṬĀDHYĀYĪ // MÁQUINA DE DERIVAR</text>
+<rect x="170" y="48" width="180" height="44" stroke="#111827"/>
+<text x="260" y="76" font-size="15" fill="#111827" text-anchor="middle">vṛkṣa + bhyas</text>
+<path d="M260 92V120M120 120H400M120 120V150M400 120V150" stroke="#111827"/>
+<rect x="30" y="150" width="180" height="62" stroke="#00569E"/>
+<text x="120" y="174" font-size="12" fill="#00569E" text-anchor="middle">REGLA 7.3.102</text>
+<text x="120" y="196" font-size="11" fill="#111827" text-anchor="middle">alarga la a: ā</text>
+<rect x="310" y="150" width="180" height="62" stroke="#00569E"/>
+<text x="400" y="174" font-size="12" fill="#00569E" text-anchor="middle">REGLA 7.3.103</text>
+<text x="400" y="196" font-size="11" fill="#111827" text-anchor="middle">en plural, a pasa a e</text>
+<path d="M120 232H400M120 226V238M400 226V238" stroke="#00569E"/>
+<text x="260" y="250" font-size="10" fill="#00569E" text-anchor="middle">ORDEN SERIAL: 102 ANTES QUE 103</text>
+<path d="M150 212L238 282M370 212L282 282" stroke="#111827"/>
+<circle cx="260" cy="300" r="30" stroke="#111827"/>
+<text x="260" y="305" font-size="13" fill="#111827" text-anchor="middle">1.4.2</text>
+<text x="300" y="296" font-size="10" fill="#00569E">vipratiṣedhe</text>
+<text x="300" y="310" font-size="10" fill="#00569E">paraṃ kāryam</text>
+<path d="M260 330V362M254 355L260 362L266 355" stroke="#111827"/>
+<rect x="170" y="362" width="180" height="44" stroke="#111827" stroke-width="2"/>
+<text x="260" y="390" font-size="15" fill="#111827" text-anchor="middle">vṛkṣebhyaḥ</text>
+<path d="M120 212V372" stroke="#111827" stroke-dasharray="4 4"/>
+<text x="40" y="390" font-size="12" fill="#111827">*vṛkṣābhyaḥ</text>
+<path d="M36 386H136" stroke="#111827"/>
+<circle class="sp" cx="490" cy="150" r="5" fill="#00B5F8"/>
+<text x="24" y="430" font-size="9" fill="#00569E" letter-spacing="1">ILUSTRATIVO: DERIVACIÓN SIMPLIFICADA, DATIVO-ABLATIVO PLURAL DE VṚKṢA (ÁRBOL)</text>
+</svg>
+</figure>
+</div></header>
+
+<section><div class="w ar">
+<p class="tldr"><strong>En esta nota:</strong> la Aṣṭādhyāyī, la gramática del sánscrito que Pāṇini compuso hacia el siglo IV a. C., deriva palabras con unas cuatro mil reglas y resuelve los choques entre ellas con una sola metarregla, la 1.4.2. En 2021 Rishi Rajpopat propuso en Cambridge una nueva lectura de esa metarregla. La lección para quien construye software es que todo sistema de reglas necesita una política explícita para los conflictos.</p>
+
+<h2>Una gramática que <em>funciona</em></h2>
+<p>En el noroeste del subcontinente indio, hacia el siglo IV antes de nuestra era, Pāṇini reunió el sánscrito en unas cuatro mil reglas cortísimas, los sūtras, organizadas en ocho capítulos. Por eso la obra se llama Aṣṭādhyāyī, «los ocho capítulos». No describe la lengua desde fuera: la produce. Se toma una raíz, se le agregan sufijos y se aplican reglas en cadena hasta obtener la palabra correcta.</p>
+<p>La obra estaba pensada para memorizarse, de modo que cada sílaba cuenta. Pāṇini usa abreviaturas, letras marcadoras que funcionan como etiquetas y un mecanismo de herencia llamado anuvṛtti: una regla deja términos en suspenso y las siguientes los reutilizan sin repetirlos. El orden del texto no es decorativo; es parte del significado.</p>
+<p>Todo sistema así se tropieza pronto con el mismo problema. Dos reglas perfectamente válidas quieren actuar a la vez sobre el mismo material y producen resultados distintos. Para ese caso, Pāṇini dejó una sola metarregla, la 1.4.2: <i>vipratiṣedhe paraṃ kāryam</i>, «en caso de conflicto, se aplica la regla para».</p>
+<p>Durante siglos, la tradición entendió «para» como «la que aparece después en el libro» y, como eso no bastaba, fue añadiendo criterios previos: la excepción le gana a la regla general, lo interno a lo externo, lo que se aplica siempre a lo que se aplica a veces. En su tesis de 2021, Rishi Rajpopat sostuvo que «para» significa otra cosa: gana la regla que actúa sobre el elemento situado a la derecha de la palabra. Su propuesta sigue en discusión entre especialistas.</p>
+
+<h2>Lo que muestra la <em>lámina</em></h2>
+<p>La ilustración simplifica un ejemplo clásico. La palabra <i>vṛkṣa</i> (árbol) recibe la terminación <i>bhyas</i> del plural. Una regla, la 7.3.102, alargaría la última vocal; otra, la 7.3.103, la convierte en e. Ambas son aplicables y no pueden aplicarse las dos. La metarregla resuelve el empate a favor de la segunda, y la forma correcta es <i>vṛkṣebhyaḥ</i>; la alternativa queda descartada.</p>
+
+<p class="pull">Un sistema de reglas no se vuelve confiable por tener más reglas, sino por declarar qué ocurre cuando dos de ellas chocan.</p>
+
+<h2>El puente con la <em>inteligencia artificial</em></h2>
+<p>Hoy muchas reglas de negocio viven como texto libre: en un documento, en un correo o en las instrucciones que se le dan a un asistente con IA. Cuando dos de esas instrucciones se contradicen, el sistema decide de forma implícita, y puede decidir distinto cada vez. Los modelos de lenguaje son buenos para leer reglas escritas en lenguaje natural y estructurarlas; lo que la tradición de Pāṇini sugiere es que la política de desempate no debe quedar a criterio del modelo, sino escrita y verificable.</p>
+
+<h2>¿Qué es la Aṣṭādhyāyī de Pāṇini?</h2>
+<p>La Aṣṭādhyāyī es una gramática del sánscrito compuesta por Pāṇini hacia el siglo IV a. C. Contiene alrededor de cuatro mil reglas breves que, aplicadas en secuencia sobre raíces y sufijos, generan las formas correctas de la lengua. Se considera uno de los primeros sistemas formales de la historia y se ha comparado con las gramáticas que hoy describen lenguajes de programación.</p>
+<p>En 1967, Peter Ingerman propuso en la revista Communications of the ACM llamar «forma Panini-Backus» a la notación con que se definió ALGOL 60. La comparación es célebre, aunque varios indólogos señalan que el método de Pāṇini y esa notación se parecen menos de lo que sugiere el nombre.</p>
+
+<h2>¿Cómo se manejan las reglas que se contradicen en un software?</h2>
+<p>El primer paso es sacar las reglas del texto libre y darles forma: un identificador, una condición, una acción y la fuente de donde salió. Con eso es posible detectar los casos en que dos reglas se activan a la vez. El segundo paso es decidir una política para esos choques y escribirla: por ejemplo, que una excepción declarada prevalece sobre la regla general que restringe, o que una regla más específica le gana a una más amplia.</p>
+<p>Cuando la política no basta para decidir, lo sano es preguntar a quien conoce el negocio y dejar registrada la respuesta junto con un caso de prueba. Así el comportamiento es predecible, se puede auditar y no depende de cómo se redactó una instrucción.</p>
+
+<h2>Ecos <em>actuales</em></h2>
+<p>La informática jurídica trabaja desde hace años con lógicas rebatibles, que modelan reglas con excepciones y una relación de superioridad entre ellas. Investigaciones recientes, como la de Horner, Mateis, Governatori y Ciabattoni (2025), exploran el uso de modelos de lenguaje para traducir normas escritas a ese tipo de lógica.</p>
+
+<h2>Lo que nos <em>llevamos</em></h2>
+<p>Pāṇini no evitó los conflictos entre reglas; los asumió como inevitables y les dio un tratamiento explícito. Esa actitud es valiosa para cualquier equipo que construya productos: las contradicciones no son errores raros, son el estado normal de un conjunto de requisitos que crece.</p>
+<p>La segunda lección es de orden. Colocar cada excepción junto a la regla que modifica y escribir el criterio de desempate en el mismo lugar que las reglas hace que el sistema se pueda leer, enseñar y mantener. Un sistema que se puede explicar suele ser un sistema que se puede confiar.</p>
+
+<div class="faq">
+<h2>Preguntas frecuentes</h2>
+<h3>¿Qué dice la regla 1.4.2 de Pāṇini?</h3>
+<p>La regla 1.4.2 de la Aṣṭādhyāyī, <i>vipratiṣedhe paraṃ kāryam</i>, indica que cuando dos reglas de igual fuerza entran en conflicto se aplica la regla «para». La tradición lo interpretó como la regla posterior en el texto, y Rishi Rajpopat propuso en 2021 que se refiere a la regla que actúa sobre el elemento de la derecha.</p>
+<h3>¿Por qué se compara a Pāṇini con la informática?</h3>
+<p>La gramática de Pāṇini es un sistema formal: reglas precisas que se aplican de manera mecánica para generar resultados correctos, con metarreglas que controlan su interacción. Por eso Peter Ingerman sugirió en 1967 el nombre «forma Panini-Backus» para la notación con que se describen lenguajes de programación.</p>
+<h3>¿Qué es una lógica rebatible?</h3>
+<p>Una lógica rebatible es un formalismo en el que las conclusiones valen por defecto y pueden ser derrotadas por reglas más fuertes, como las excepciones. Se usa en informática jurídica para representar normas con excepciones y decidir cuál prevalece cuando dos se aplican a la vez.</p>
+</div>
+
+<h2>Para leer más</h2>
+<p>Frits Staal, «Euclid and Pāṇini», Philosophy East and West (1965).<br>Paul Kiparsky, «On the Architecture of Pāṇini's Grammar» (2009).</p>
+
+<h2>Fuentes</h2>
+<p><a href="https://www.cam.ac.uk/system/files/rajpopat_phd_thesis_15_dec_2022.pdf">Rishi Rajpopat, In Pāṇini We Trust, Universidad de Cambridge, 2021 (publicada en 2022)</a><br>
+<a href="https://edizionicafoscari.it/media/pdf/article/bhasha/2023/1/art-10.30687-bhasha-2785-5953-2023-01-002_IGAwo6K.pdf">Revista Bhasha, Edizioni Ca' Foscari, 2023</a><br>
+<a href="https://repository.dl.itc.u-tokyo.ac.jp/record/2014503/files/ggr_e047001.pdf">Traducción anotada de la Aṣṭādhyāyī 1.4.1–1.4.110, Universidad de Tokio</a><br>
+<a href="https://list.indology.info/pipermail/indology/1993-October/000712.html">Peter Z. Ingerman, «Panini-Backus Form Suggested», Communications of the ACM, 1967 (reproducido en la lista Indology, 1993)</a><br>
+<a href="https://arxiv.org/abs/2506.08899v2">Horner, Mateis, Governatori y Ciabattoni, From Legal Texts to Defeasible Deontic Logic via LLMs, arXiv, 2025</a><br>
+<a href="https://archive.org/details/ashtadhyayitrans06paniuoft">Srisa Chandra Vasu, The Ashtadhyayi of Panini, traducción al inglés, 1897</a></p>
+</div></section>
+<footer><div class="w">Want it. Analyze it. Build it<b>.</b> · Wantalyze Lab Notes · Serie Biblioteca Vintage 052</div></footer>
+</body>
+</html>

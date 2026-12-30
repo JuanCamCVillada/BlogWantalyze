@@ -1,5 +1,13 @@
 [
   {
+    "numero": "052",
+    "titulo": "La regla que gana",
+    "slug": "la-regla-que-gana",
+    "ruta": "posts/052-la-regla-que-gana/",
+    "miniatura": "posts/052-la-regla-que-gana/miniatura.png",
+    "fecha": "2026-12-30"
+  },
+  {
     "numero": "051",
     "titulo": "La estructura que emerge",
     "slug": "la-estructura-que-emerge",
