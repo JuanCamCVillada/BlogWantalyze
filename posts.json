@@ -1,5 +1,13 @@
 [
   {
+    "numero": "053",
+    "titulo": "El salto de nivel",
+    "slug": "el-salto-de-nivel",
+    "ruta": "posts/053-el-salto-de-nivel/",
+    "miniatura": "posts/053-el-salto-de-nivel/miniatura.png",
+    "fecha": "2026-12-31"
+  },
+  {
     "numero": "052",
     "titulo": "La regla que gana",
     "slug": "la-regla-que-gana",
