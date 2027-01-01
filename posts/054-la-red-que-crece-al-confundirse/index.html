@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>La red que crece al confundirse · Wantalyze</title>
+<meta name="description" content="EPAM, el programa de Edward Feigenbaum (1959), aprendía creciendo un árbol de pruebas solo cuando confundía dos estímulos. Qué fue y qué enseña hoy.">
+<meta property="og:title" content="La red que crece al confundirse · Wantalyze">
+<meta property="og:description" content="EPAM, el programa de Edward Feigenbaum (1959), aprendía creciendo un árbol de pruebas solo cuando confundía dos estímulos. Qué fue y qué enseña hoy.">
+<meta property="og:image" content="miniatura.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&family=Instrument+Serif:ital@1&family=JetBrains+Mono&display=swap" rel="stylesheet">
+<style>:root{--p:#F9FEFD;--l:#E5E7EB;--i:#111827;--d:#00569E;--s:#00B5F8;--g:#62CFFE;--m:#E0F1FF;--e:cubic-bezier(.2,.8,.2,1);--sans:-apple-system,BlinkMacSystemFont,Inter,system-ui,sans-serif;--mono:ui-monospace,"JetBrains Mono",Menlo,monospace;--serif:"Instrument Serif",Georgia,serif}*{box-sizing:border-box}body{margin:0;background:var(--p);color:var(--i);font:17px/1.6 var(--sans)}a{color:var(--d)}.lb{font:500 11px/1.3 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--d)}em{font-family:var(--serif);font-weight:400;color:var(--d)}nav{position:sticky;top:0;z-index:9;background:var(--p);border-bottom:1px solid var(--i);display:flex;justify-content:space-between;padding:10px 24px}.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--s);margin-right:6px}.w{max-width:1080px;margin:0 auto;padding:0 24px}.hero{background:linear-gradient(var(--p),var(--m))}.hero .w{display:grid;grid-template-columns:1fr 1fr;gap:40px;padding:56px 24px;align-items:center}h1{font-weight:900;font-size:clamp(42px,7vw,80px);line-height:.95;letter-spacing:-.035em;margin:14px 0 22px}.fi{border-top:1.5px solid var(--i);padding-top:10px;font:13px/1.6 var(--mono)}.pl{margin:0;border:1.5px solid var(--i);box-shadow:6px 6px 0 var(--d);background:var(--p) repeating-linear-gradient(0deg,rgba(0,86,158,.1) 0 1px,transparent 1px 64px),repeating-linear-gradient(90deg,rgba(0,86,158,.1) 0 1px,transparent 1px 64px)}.pl svg{display:block;width:100%;height:auto}section{padding:56px 0;border-top:1px solid var(--l)}.c{display:grid;grid-template-columns:180px 1fr;gap:40px}.pr{max-width:68ch}h2{font-size:clamp(26px,4vw,36px);letter-spacing:-.02em;margin:0 0 20px}.core{background:var(--m);border:1.5px solid var(--i);padding:28px 32px;font-size:clamp(20px,2.6vw,25px);line-height:1.35}.win{border:2px solid var(--i);box-shadow:6px 6px 0 var(--d);transition:transform .2s var(--e),box-shadow .2s var(--e)}.win:hover{transform:translate(-2px,-2px);box-shadow:8px 8px 0 var(--d)}.bar{display:flex;gap:8px;align-items:center;height:28px;padding:0 8px;border-bottom:2px solid var(--i);font:12px var(--mono);text-transform:uppercase}.bar i{flex:1;height:12px;background:repeating-linear-gradient(var(--i) 0 2px,transparent 2px 4px)}.bd{padding:20px}.inv .bd{background:var(--i);color:var(--p)}.duo,.fl{display:grid;gap:24px}.duo{grid-template-columns:1fr 1fr}.fl{grid-template-columns:repeat(3,1fr)}.fl>div{border:1.5px solid var(--i);padding:22px}.n{font:900 52px/1 var(--sans);color:var(--m);-webkit-text-stroke:1.5px var(--d)}.log{font:14px/1.7 var(--mono)}footer{background:var(--i);color:var(--p);padding:40px 0;font:500 12px var(--mono);letter-spacing:.12em;text-transform:uppercase}footer b{color:var(--s)}@keyframes up{from{opacity:0;transform:translateY(16px)}}@keyframes dr{to{stroke-dashoffset:0}}@keyframes fd{from{opacity:0}}@keyframes pu{50%{transform:scale(1.7);opacity:.45}}.hero .lb,h1,.fi{animation:up .8s var(--e) both}h1{animation-delay:.12s}.fi{animation-delay:.24s}.pl{animation:fd .6s .2s both}.pl svg :is(path,line,circle,rect,polyline,ellipse):not([stroke-dasharray]){stroke-dasharray:1200;stroke-dashoffset:1200;animation:dr 2.6s .3s var(--e) forwards}.pl svg text{animation:fd .6s 1.6s both}.sp,.dot{transform-box:fill-box;transform-origin:center;animation:pu 2.4s 2.8s ease-in-out infinite}.dot{animation-delay:0s}@supports(animation-timeline:view()){section>.w{animation:up linear both;animation-timeline:view();animation-range:entry 0% entry 40%}.g :is(line,path){stroke-dasharray:400;stroke-dashoffset:400;animation:dr linear both;animation-timeline:view();animation-range:entry 10% cover 40%}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}@media(max-width:820px){.hero .w,.duo,.c,.fl{grid-template-columns:1fr}}.dek{font-size:20px;line-height:1.45;max-width:34ch;margin:0 0 20px}.ar{max-width:760px}.ar p{max-width:68ch}.ar h2{margin-top:48px}.ar h3{font-size:20px;margin:28px 0 8px}.pull{margin:40px 0;padding:24px 28px;background:var(--m);border:1.5px solid var(--i);font-size:clamp(20px,2.6vw,25px);line-height:1.35}.tldr{margin:0 0 40px;padding:20px 24px;border-left:3px solid var(--d);background:var(--m);font-size:18px}.faq{margin-top:56px;border-top:1.5px solid var(--i);padding-top:8px}</style>
+</head>
+<body>
+<nav><span class="lb">WANTALYZE // LAB NOTES</span><span class="lb"><b class=dot></b>BLOG · 06.15°N 75.37°W</span></nav>
+<header class="hero"><div class="w">
+<div>
+<div class="lb">[ LAB NOTES ] // IA antigua y futuristas</div>
+<h1>La red que crece al <em>confundirse</em></h1>
+<p class="dek">En 1959 un programa aprendía sílabas sin sentido guardando solo lo justo para no confundirlas. Esa economía sigue siendo una lección de diseño.</p>
+</div>
+<figure class="pl">
+<svg role="img" aria-label="Esquema de una red de discriminación: un estímulo entra por una prueba de la primera letra que se divide en tres ramas; en la rama D, una segunda prueba de la tercera letra separa dos sílabas confundidas y añade una rama nueva punteada." viewBox="0 0 480 360" xmlns="http://www.w3.org/2000/svg" font-family="ui-monospace,JetBrains Mono,Menlo,monospace" font-size="10" fill="#111827">
+<line x1="240" y1="6" x2="240" y2="30" stroke="#00569E" stroke-width="1.5"/>
+<polyline points="234,22 240,30 246,22" fill="none" stroke="#00569E" stroke-width="1.5"/>
+<text x="250" y="18" fill="#00569E">ESTÍMULO: «DAK»</text>
+<rect x="180" y="32" width="120" height="34" fill="#F9FEFD" stroke="#111827" stroke-width="1.5"/>
+<text x="240" y="53" text-anchor="middle">T1 · 1.ª LETRA</text>
+<line x1="200" y1="66" x2="90" y2="130" stroke="#111827" stroke-width="1.5"/>
+<line x1="240" y1="66" x2="240" y2="130" stroke="#111827" stroke-width="1.5"/>
+<line x1="280" y1="66" x2="390" y2="130" stroke="#111827" stroke-width="1.5"/>
+<text x="128" y="96" fill="#00569E">D</text>
+<text x="246" y="100" fill="#00569E">J</text>
+<text x="344" y="96" fill="#00569E">X</text>
+<rect x="30" y="130" width="120" height="34" fill="#F9FEFD" stroke="#111827" stroke-width="1.5"/>
+<text x="90" y="151" text-anchor="middle">T2 · 3.ª LETRA</text>
+<rect x="200" y="130" width="80" height="34" fill="#E0F1FF" stroke="#00569E" stroke-width="1.5"/>
+<text x="240" y="151" text-anchor="middle">J_R</text>
+<rect x="350" y="130" width="80" height="34" fill="#E0F1FF" stroke="#00569E" stroke-width="1.5"/>
+<text x="390" y="151" text-anchor="middle">X_F</text>
+<circle class="sp" cx="150" cy="130" r="6" fill="#00B5F8" stroke="#111827" stroke-width="1"/>
+<line x1="60" y1="164" x2="40" y2="230" stroke="#111827" stroke-width="1.5"/>
+<line x1="120" y1="164" x2="160" y2="230" stroke="#00569E" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="34" y="200" fill="#00569E">X</text>
+<text x="148" y="200" fill="#00569E">K</text>
+<rect x="0" y="230" width="80" height="34" fill="#E0F1FF" stroke="#00569E" stroke-width="1.5"/>
+<text x="40" y="251" text-anchor="middle">D_X</text>
+<rect x="120" y="230" width="80" height="34" fill="#E0F1FF" stroke="#00569E" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="160" y="251" text-anchor="middle">D_K</text>
+<text x="170" y="120" fill="#00569E">CONFUSIÓN: DAX / DAK</text>
+<text x="210" y="208" fill="#00569E">RAMA NUEVA (PUNTEADA)</text>
+<text x="210" y="222">IMAGEN PARCIAL: LO JUSTO</text>
+<line x1="460" y1="49" x2="460" y2="247" stroke="#00569E" stroke-width="1"/>
+<line x1="454" y1="49" x2="466" y2="49" stroke="#00569E" stroke-width="1"/>
+<line x1="454" y1="247" x2="466" y2="247" stroke="#00569E" stroke-width="1"/>
+<text x="452" y="152" text-anchor="end" fill="#00569E">PROF. 2</text>
+<line x1="0" y1="300" x2="480" y2="300" stroke="#111827" stroke-width="1"/>
+<text x="0" y="320">FIG. 1 — RED DE DISCRIMINACIÓN QUE CRECE</text>
+<text x="0" y="338" fill="#00569E">ESQUEMA ILUSTRATIVO · SÍLABAS SIN SENTIDO</text>
+</svg>
+</figure>
+</div></header>
+<section><div class="w ar">
+<p class="tldr"><strong>En esta nota:</strong> EPAM (Elementary Perceiver and Memorizer) fue un programa escrito por Edward A. Feigenbaum bajo la dirección de Herbert A. Simon en el Carnegie Institute of Technology, descrito en un informe de RAND de 1959 y presentado en la Western Joint Computer Conference de 1961. Aprendía haciendo crecer un árbol de pruebas solo cuando confundía dos estímulos, y guardaba de cada uno lo mínimo para distinguirlo. La lección vigente: un sistema que aprende debe crecer donde se equivoca y revisar lo que ya sabía cada vez que cambia.</p>
+
+<h2>Una pregunta sobre la <em>memoria</em></h2>
+<p>A finales de los años cincuenta, la psicología experimental llevaba décadas midiendo cómo la gente memoriza listas de sílabas sin sentido: combinaciones como «DAX» o «JIR» elegidas para que no evocaran nada. Se sabía cuántos intentos costaba aprenderlas, qué parejas se confundían y cómo se olvidaban. Lo que faltaba era un mecanismo preciso que explicara todo eso a la vez.</p>
+<p>Edward Feigenbaum, entonces en su doctorado en Pittsburgh con Herbert Simon, propuso escribir ese mecanismo como un programa. Su tesis apareció primero como el documento de RAND <em>An Information Processing Theory of Verbal Learning</em>, fechado en octubre de 1959, y en mayo de 1961 presentó la versión pública en la Western Joint Computer Conference. El programa, en el lenguaje IPL-V, se llamó EPAM.</p>
+<p>La idea central era una red de discriminación: un árbol de pruebas y ramas. Cada estímulo bajaba por el árbol respondiendo preguntas muy simples, como cuál es su primera letra o cuál es la tercera, hasta llegar a una hoja. En esa hoja había una imagen guardada del estímulo, pero incompleta: apenas lo necesario para reconocerlo entre los demás.</p>
+<p>El árbol no se diseñaba por adelantado. Crecía. Cuando dos sílabas distintas terminaban en la misma hoja, el programa buscaba una diferencia entre ellas y añadía una prueba nueva exactamente en ese punto. Así, la estructura reflejaba la historia de sus confusiones y nada más.</p>
+<p>Ese diseño producía efectos que Feigenbaum comparó con datos humanos, incluido un tipo de olvido curioso: al añadir pruebas, un indicio que antes llevaba a una respuesta podía terminar en otra rama. El recuerdo seguía ahí, pero el camino hacia él había cambiado. Con Simon generalizó el modelo en EPAM III, y la noción de «chunk» que ayudó a formalizar alimentó después estudios sobre la memoria de expertos, del ajedrez a la medicina.</p>
+
+<h2>Lo que muestra la <em>lámina</em></h2>
+<p>La ilustración es un esquema, no una reproducción de los diagramas originales. Arriba entra un estímulo y pasa por una primera prueba que lo reparte según su letra inicial. En la rama de la D dos sílabas se confundían, así que aparece una segunda prueba, la de la tercera letra, y con ella una rama nueva dibujada en punteado. La cota lateral marca la profundidad: el árbol solo es tan hondo como sus confusiones lo exigieron.</p>
+
+<p class="pull">No hace falta saberlo todo de algo para reconocerlo: basta con la pregunta que lo separa de lo que se le parece. Y cada pregunta nueva puede mover lo que ya sabías.</p>
+
+<h2>El puente con la <em>IA</em></h2>
+<p>Las pruebas de EPAM eran mecánicas y diminutas, pensadas para letras en posiciones fijas. Los modelos de lenguaje actuales pueden formular y responder pruebas en lenguaje natural sobre textos reales, lo que permite volver a la forma de árbol sin perder comprensión. Es una manera de combinar la flexibilidad de un modelo grande con la trazabilidad de una estructura que cualquiera puede leer de arriba abajo.</p>
+<p>La segunda mitad de la lección es el olvido por interferencia. En 1959 era un fenómeno psicológico que el modelo reproducía; hoy es un riesgo práctico de cualquier sistema que se ajusta con el uso. Un cambio pensado para corregir un caso puede desviar otros que ya funcionaban, y rara vez alguien lo avisa.</p>
+
+<h2>¿Qué fue EPAM de Edward Feigenbaum?</h2>
+<p>EPAM (Elementary Perceiver and Memorizer) fue un programa de computador creado por Edward A. Feigenbaum con Herbert A. Simon entre 1959 y 1961 para simular cómo las personas aprenden de memoria listas de sílabas sin sentido. Su estructura principal era una red de discriminación, un árbol de pruebas que crecía cada vez que el programa confundía dos estímulos distintos.</p>
+<p>Se considera uno de los primeros modelos computacionales del aprendizaje humano y un antecedente de los árboles de decisión y de la teoría de los «chunks». Versiones posteriores, como EPAM III y EPAM IV, se usaron para estudiar la percepción y la memoria de expertos.</p>
+
+<h2>¿Cómo evitar que un sistema de software desaprenda lo que ya funcionaba?</h2>
+<p>La práctica más sólida es tener un conjunto de casos de referencia que representen lo que el sistema ya resuelve bien y volver a ejecutarlo completo cada vez que se cambia una regla, un modelo o una configuración. Lo importante no es solo saber si el caso nuevo quedó bien, sino qué casos viejos cambiaron de resultado, para revisarlos antes de publicar.</p>
+<p>Ayuda también que los cambios sean pequeños y localizados, como las ramas de EPAM: corregir exactamente donde hubo un error, documentar por qué y mantener la estructura legible para que una persona pueda seguir el camino de una decisión. En productos con IA, eso suele significar separar las reglas explícitas del comportamiento del modelo y medir ambas cosas por separado.</p>
+
+<h2>Ecos <em>actuales</em></h2>
+<p>La investigación reciente explora árboles de clasificación cuyas preguntas en cada nodo están escritas en lenguaje natural y las responde un modelo de lenguaje, como el trabajo ACT (Agentic Classification Tree), así como métodos que destilan el criterio de un modelo grande en árboles de decisión legibles.</p>
+
+<h2>Lo que nos <em>llevamos</em></h2>
+<p>Un sistema no tiene que modelar el mundo entero para funcionar bien; tiene que distinguir lo que importa distinguir. Empezar pequeño y crecer solo donde aparece una confusión real produce estructuras más simples, más baratas y más fáciles de explicar que las diseñadas de una vez para todos los casos imaginables.</p>
+<p>La otra mitad es humildad con lo aprendido. Cada mejora es también un cambio en lo que ya había, y la única forma de saber si algo se rompió en silencio es volver a mirar. Diseñar para ese repaso desde el principio es la diferencia entre un producto que mejora y uno que solo cambia.</p>
+
+<div class="faq">
+<h2>Preguntas frecuentes</h2>
+<h3>¿Quién creó EPAM y cuándo?</h3>
+<p>EPAM fue creado por Edward A. Feigenbaum como tesis doctoral en el Carnegie Institute of Technology, bajo la dirección de Herbert A. Simon. El primer informe de EPAM es de 1959 (RAND P-1817) y la presentación pública fue en la Western Joint Computer Conference de 1961.</p>
+<h3>¿Qué es una red de discriminación en EPAM?</h3>
+<p>La red de discriminación de EPAM es un árbol de pruebas simples que clasifica cada estímulo hasta una hoja con una imagen parcial de ese estímulo. La red de discriminación crece añadiendo una prueba nueva solo cuando dos estímulos distintos terminan en la misma hoja.</p>
+<h3>¿Cómo explicaba EPAM el olvido?</h3>
+<p>En EPAM el olvido no era borrar información, sino perder el camino hacia ella cuando el árbol crecía. Una prueba nueva podía hacer que un indicio antiguo llegara a otra rama, de modo que la respuesta guardada en EPAM dejaba de encontrarse.</p>
+</div>
+
+<h2>Para leer más</h2>
+<p>William G. Chase y Herbert A. Simon, «Perception in Chess», <em>Cognitive Psychology</em> (1973).</p>
+<p>Fernand Gobet y colegas, «Chunking mechanisms in human learning», <em>Trends in Cognitive Sciences</em> (2001).</p>
+
+<h2>Fuentes</h2>
+<p class="log">
+<a href="https://www.rand.org/pubs/papers/P1817.html">Edward A. Feigenbaum, An Information Processing Theory of Verbal Learning, RAND Corporation (1959)</a><br>
+<a href="https://www.rand.org/pubs/papers/P2235.html">Edward A. Feigenbaum, The Simulation of Verbal Learning Behavior, RAND Corporation (1961)</a><br>
+<a href="https://aitopics.org/doc/classics:1CAB0E68">Feigenbaum, texto de la Western Joint Computer Conference, AITopics / AAAI (1961)</a><br>
+<a href="https://www.rand.org/pubs/papers/P2555.html">Edward A. Feigenbaum y Herbert A. Simon, Generalization of an Elementary Perceiving and Memorizing Machine, RAND Corporation (1962)</a><br>
+<a href="https://www.historyofinformation.com/detail.php?id=3869">Jeremy Norman, History of Information, ficha sobre EPAM (2013)</a><br>
+<a href="https://arxiv.org/html/2509.26433v3">ACT: Agentic Classification Tree, arXiv (2025)</a>
+</p>
+</div></section>
+<footer><div class="w">Want it. Analyze it. Build it<b>.</b> · Wantalyze Lab Notes · Serie Biblioteca Vintage 054</div></footer>
+</body>
+</html>

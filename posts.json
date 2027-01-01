@@ -1,5 +1,13 @@
 [
   {
+    "numero": "054",
+    "titulo": "La red que crece al confundirse",
+    "slug": "la-red-que-crece-al-confundirse",
+    "ruta": "posts/054-la-red-que-crece-al-confundirse/",
+    "miniatura": "posts/054-la-red-que-crece-al-confundirse/miniatura.png",
+    "fecha": "2027-01-01"
+  },
+  {
     "numero": "053",
     "titulo": "El salto de nivel",
     "slug": "el-salto-de-nivel",
