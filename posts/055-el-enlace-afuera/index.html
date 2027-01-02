@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>El enlace afuera: Microcosm y los enlaces que viven fuera del texto · Wantalyze</title>
+<meta name="description" content="Microcosm (Southampton, 1990) guardó los enlaces fuera de los documentos y creó el enlace genérico. Qué fue y qué enseña hoy a quien construye software.">
+<meta property="og:title" content="El enlace afuera: Microcosm y los enlaces que viven fuera del texto">
+<meta property="og:description" content="Microcosm (Southampton, 1990) guardó los enlaces fuera de los documentos y creó el enlace genérico. Qué fue y qué enseña hoy a quien construye software.">
+<meta property="og:image" content="miniatura.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&family=Instrument+Serif:ital@1&family=JetBrains+Mono&display=swap">
+<style>:root{--p:#F9FEFD;--l:#E5E7EB;--i:#111827;--d:#00569E;--s:#00B5F8;--g:#62CFFE;--m:#E0F1FF;--e:cubic-bezier(.2,.8,.2,1);--sans:-apple-system,BlinkMacSystemFont,Inter,system-ui,sans-serif;--mono:ui-monospace,"JetBrains Mono",Menlo,monospace;--serif:"Instrument Serif",Georgia,serif}*{box-sizing:border-box}body{margin:0;background:var(--p);color:var(--i);font:17px/1.6 var(--sans)}a{color:var(--d)}.lb{font:500 11px/1.3 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--d)}em{font-family:var(--serif);font-weight:400;color:var(--d)}nav{position:sticky;top:0;z-index:9;background:var(--p);border-bottom:1px solid var(--i);display:flex;justify-content:space-between;padding:10px 24px}.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--s);margin-right:6px}.w{max-width:1080px;margin:0 auto;padding:0 24px}.hero{background:linear-gradient(var(--p),var(--m))}.hero .w{display:grid;grid-template-columns:1fr 1fr;gap:40px;padding:56px 24px;align-items:center}h1{font-weight:900;font-size:clamp(42px,7vw,80px);line-height:.95;letter-spacing:-.035em;margin:14px 0 22px}.fi{border-top:1.5px solid var(--i);padding-top:10px;font:13px/1.6 var(--mono)}.pl{margin:0;border:1.5px solid var(--i);box-shadow:6px 6px 0 var(--d);background:var(--p) repeating-linear-gradient(0deg,rgba(0,86,158,.1) 0 1px,transparent 1px 64px),repeating-linear-gradient(90deg,rgba(0,86,158,.1) 0 1px,transparent 1px 64px)}.pl svg{display:block;width:100%;height:auto}section{padding:56px 0;border-top:1px solid var(--l)}.c{display:grid;grid-template-columns:180px 1fr;gap:40px}.pr{max-width:68ch}h2{font-size:clamp(26px,4vw,36px);letter-spacing:-.02em;margin:0 0 20px}.core{background:var(--m);border:1.5px solid var(--i);padding:28px 32px;font-size:clamp(20px,2.6vw,25px);line-height:1.35}.win{border:2px solid var(--i);box-shadow:6px 6px 0 var(--d);transition:transform .2s var(--e),box-shadow .2s var(--e)}.win:hover{transform:translate(-2px,-2px);box-shadow:8px 8px 0 var(--d)}.bar{display:flex;gap:8px;align-items:center;height:28px;padding:0 8px;border-bottom:2px solid var(--i);font:12px var(--mono);text-transform:uppercase}.bar i{flex:1;height:12px;background:repeating-linear-gradient(var(--i) 0 2px,transparent 2px 4px)}.bd{padding:20px}.inv .bd{background:var(--i);color:var(--p)}.duo,.fl{display:grid;gap:24px}.duo{grid-template-columns:1fr 1fr}.fl{grid-template-columns:repeat(3,1fr)}.fl>div{border:1.5px solid var(--i);padding:22px}.n{font:900 52px/1 var(--sans);color:var(--m);-webkit-text-stroke:1.5px var(--d)}.log{font:14px/1.7 var(--mono)}footer{background:var(--i);color:var(--p);padding:40px 0;font:500 12px var(--mono);letter-spacing:.12em;text-transform:uppercase}footer b{color:var(--s)}@keyframes up{from{opacity:0;transform:translateY(16px)}}@keyframes dr{to{stroke-dashoffset:0}}@keyframes fd{from{opacity:0}}@keyframes pu{50%{transform:scale(1.7);opacity:.45}}.hero .lb,h1,.fi{animation:up .8s var(--e) both}h1{animation-delay:.12s}.fi{animation-delay:.24s}.pl{animation:fd .6s .2s both}.pl svg :is(path,line,circle,rect,polyline,ellipse):not([stroke-dasharray]){stroke-dasharray:1200;stroke-dashoffset:1200;animation:dr 2.6s .3s var(--e) forwards}.pl svg text{animation:fd .6s 1.6s both}.sp,.dot{transform-box:fill-box;transform-origin:center;animation:pu 2.4s 2.8s ease-in-out infinite}.dot{animation-delay:0s}@supports(animation-timeline:view()){section>.w{animation:up linear both;animation-timeline:view();animation-range:entry 0% entry 40%}.g :is(line,path){stroke-dasharray:400;stroke-dashoffset:400;animation:dr linear both;animation-timeline:view();animation-range:entry 10% cover 40%}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}@media(max-width:820px){.hero .w,.duo,.c,.fl{grid-template-columns:1fr}}.dek{font-size:20px;line-height:1.45;max-width:34ch;margin:0 0 20px}.ar{max-width:760px}.ar p{max-width:68ch}.ar h2{margin-top:48px}.ar h3{font-size:20px;margin:28px 0 8px}.pull{margin:40px 0;padding:24px 28px;background:var(--m);border:1.5px solid var(--i);font-size:clamp(20px,2.6vw,25px);line-height:1.35}.tldr{margin:0 0 40px;padding:20px 24px;border-left:3px solid var(--d);background:var(--m);font-size:18px}.faq{margin-top:56px;border-top:1.5px solid var(--i);padding-top:8px}</style>
+</head>
+<body>
+<nav><span class="lb">WANTALYZE // LAB NOTES</span><span class="lb"><b class="dot"></b>BLOG · 06.15°N 75.37°W</span></nav>
+<header class="hero"><div class="w">
+<div>
+<p class="lb">[ LAB NOTES ] // hipertexto y amplificar la mente</p>
+<h1>El enlace <em>afuera</em></h1>
+<p class="dek">En 1990, un equipo de Southampton sacó los enlaces de dentro de los documentos. Esa decisión, olvidada tras el triunfo de la web, vuelve a importar en la era de la IA.</p>
+</div>
+<figure class="pl"><svg role="img" aria-label="Esquema ilustrativo de Microcosm: tres documentos, uno de ellos una imagen de solo lectura, envían sus selecciones a una base de enlaces externa dividida en enlaces específicos, locales y genéricos" viewBox="0 0 480 360" xmlns="http://www.w3.org/2000/svg" font-family="ui-monospace,Menlo,monospace" font-size="10" fill="none" stroke="#111827" stroke-width="1.5">
+<rect x="28" y="40" width="160" height="80"/>
+<line x1="40" y1="60" x2="172" y2="60" stroke="#00569E"/>
+<line x1="40" y1="76" x2="150" y2="76" stroke="#00569E"/>
+<line x1="40" y1="92" x2="166" y2="92" stroke="#00569E"/>
+<rect x="96" y="86" width="44" height="12"/>
+<rect x="28" y="146" width="160" height="80"/>
+<line x1="40" y1="166" x2="160" y2="166" stroke="#00569E"/>
+<line x1="40" y1="182" x2="172" y2="182" stroke="#00569E"/>
+<line x1="40" y1="198" x2="140" y2="198" stroke="#00569E"/>
+<rect x="60" y="192" width="44" height="12"/>
+<rect x="28" y="252" width="160" height="80" stroke-dasharray="4 3"/>
+<polyline points="40,320 78,284 108,304 138,272 176,320" stroke="#00569E"/>
+<rect x="120" y="290" width="44" height="12"/>
+<rect x="318" y="70" width="134" height="230"/>
+<line x1="318" y1="128" x2="452" y2="128"/>
+<line x1="318" y1="186" x2="452" y2="186"/>
+<line x1="318" y1="244" x2="452" y2="244"/>
+<path d="M150 76 C240 76 260 100 318 100" stroke="#00569E"/>
+<path d="M172 182 C240 182 262 157 318 157" stroke="#00569E"/>
+<path d="M140 92 C230 92 262 215 318 215" stroke="#00569E"/>
+<path d="M104 198 C210 198 262 215 318 215" stroke="#00569E"/>
+<path d="M164 296 C240 296 262 215 318 215" stroke="#00569E"/>
+<line x1="40" y1="132" x2="150" y2="132" stroke="#00569E"/>
+<line x1="40" y1="127" x2="40" y2="137" stroke="#00569E"/>
+<line x1="150" y1="127" x2="150" y2="137" stroke="#00569E"/>
+<g fill="#111827" stroke="none">
+<text x="28" y="33">DOC A</text>
+<text x="28" y="141">DOC B</text>
+<text x="28" y="247">IMG C · SOLO LECTURA</text>
+<text x="318" y="62">LINKBASE</text>
+<text x="330" y="112">ESPECÍFICO</text>
+<text x="330" y="170">LOCAL</text>
+<text x="330" y="228">GENÉRICO</text>
+<text x="330" y="272" font-size="8">BÚSQUEDA EN LA BASE</text>
+<text x="66" y="146" font-size="8" fill="#00569E">offset 214</text>
+<text x="318" y="318" font-size="8">esquema ilustrativo</text>
+</g>
+<circle class="sp" cx="318" cy="215" r="5" fill="#00B5F8" stroke="none"/>
+</svg></figure>
+</div></header>
+<section><div class="w ar">
+<p class="tldr"><strong>En esta nota:</strong> Microcosm fue un sistema de hipermedia abierta creado en la Universidad de Southampton desde 1989 por Andrew Fountain, Wendy Hall, Ian Heath y Hugh Davis, y presentado en ECHT'90 (París, 1990). Guardaba los enlaces en bases separadas de los documentos e inventó el enlace genérico, que se aplica a cualquier aparición de una frase en cualquier documento. La lección vigente: el conocimiento sobre cómo se relaciona la información puede gestionarse aparte del contenido.</p>
+
+<h2>Un laboratorio <em>incómodo</em></h2>
+<p>A finales de los ochenta el hipertexto ya existía en productos comerciales, pero casi todos compartían un hábito: el enlace vivía incrustado dentro del documento, en un formato cerrado. Eso tenía costos concretos. No se podía enlazar desde un CD-ROM ni desde una imagen, porque no había dónde escribir. Si un documento cambiaba, sus enlaces podían romperse. Y cada enlace se tejía a mano, uno por uno.</p>
+<p>En 1989 un grupo del departamento de Electrónica y Ciencias de la Computación de la Universidad de Southampton, con Wendy Hall como figura central, empezó a diseñar otra cosa. En noviembre de 1990, Andrew Fountain, Wendy Hall, Ian Heath y Hugh Davis presentaron en la conferencia europea de hipertexto ECHT'90, en París, el artículo que describía Microcosm como un modelo abierto de hipermedia con enlaces dinámicos.</p>
+<p>La propuesta era simple de enunciar. Los enlaces no se guardan en el documento sino en bases de enlaces aparte, llamadas linkbases. Seguir un enlace se vuelve una consulta: quien lee selecciona una palabra o un fragmento en cualquier aplicación, pide seguir el enlace y el sistema pregunta a las bases si existe algo para esa selección.</p>
+<p>De ahí salían tres tipos de enlace. El específico unía un punto exacto de un documento, registrado por su posición en el archivo. El local valía para cualquier aparición de la frase dentro de un documento concreto. El genérico valía para cualquier aparición de la frase en cualquier documento del sistema, incluidos los que aún no existían.</p>
+<p>Microcosm corrió sobre Windows 3.x, tuvo versiones en desarrollo para Macintosh y Unix, y a mediados de los noventa se conectó con la naciente World Wide Web mediante un servicio de enlaces distribuido. La web, sin embargo, adoptó el enlace incrustado de HTML, y el modelo de Southampton quedó como referencia académica.</p>
+
+<h2>Lo que muestra la <em>lámina</em></h2>
+<p>A la izquierda hay tres documentos: dos de texto y una imagen marcada como solo lectura. Ninguno contiene enlaces. Cada selección viaja hacia la derecha, a una base de enlaces dividida en tres cajones: específico, local y genérico. La cota sobre el primer documento recuerda que los enlaces específicos dependían de un desplazamiento dentro del archivo. El punto luminoso marca el cajón genérico, donde convergen selecciones de documentos distintos. El esquema es ilustrativo, no una reproducción de la interfaz original.</p>
+
+<div class="pull">Un enlace es conocimiento sobre una relación, y ese conocimiento puede vivir fuera del texto, en una base que se consulta y se cuida aparte.</div>
+
+<h2>¿Qué fue Microcosm, el sistema de hipermedia de Southampton?</h2>
+<p>Microcosm fue un sistema de hipermedia abierta desarrollado en la Universidad de Southampton a partir de 1989 y descrito por primera vez en ECHT'90 por Fountain, Hall, Heath y Davis. Su principio rector fue separar los enlaces de los datos: los documentos quedaban intactos y toda la información sobre enlaces se guardaba en bases consultables, lo que permitía enlazar desde aplicaciones de terceros y desde material de solo lectura.</p>
+<p>Su aporte más citado es el enlace genérico. Como un enlace genérico se aplica a cualquier documento que contenga la frase, el trabajo de enlazar crece con la cantidad de conceptos y no con las combinaciones entre documentos. El propio equipo documentó el costo: al separar enlaces y contenido aparecen problemas de integridad cuando los documentos se editan, tema de la tesis doctoral de Hugh Davis en 1995.</p>
+
+<h2>¿Qué es un enlace genérico y en qué se diferencia de una búsqueda?</h2>
+<p>Un enlace genérico asocia un destino con cualquier aparición de una palabra o frase, en cualquier documento. Una búsqueda de texto parte de una consulta y devuelve destinos posibles; el enlace genérico hace lo inverso: define de antemano qué fuentes llevan a un destino. Los investigadores de Southampton subrayaron la diferencia de intención: un enlace expresa lo que un autor sabe sobre la relación entre dos cosas, mientras que una búsqueda solo encuentra coincidencias.</p>
+
+<h2>El puente con la <em>IA</em></h2>
+<p>El enlace genérico de 1990 tenía un límite duro: reconocía la cadena exacta y nada más. Si un documento decía la misma idea con otras palabras, el enlace no aparecía. Los modelos de lenguaje actuales reconocen paráfrasis y pueden señalar el tramo donde vieron una idea, lo que amplía mucho el alcance de un enlace definido por concepto.</p>
+<p>La lección de Microcosm sugiere cómo usar esa capacidad con criterio. La relación entre conceptos sigue siendo conocimiento que conviene declarar, revisar y mantener aparte del contenido; la IA puede proponer dónde aplica, pero la base de relaciones merece un dueño humano y controles de integridad, igual que en Southampton.</p>
+
+<h2>¿Cómo se organiza la documentación de un proyecto de software para que no se rompa?</h2>
+<p>Una práctica útil es separar el contenido de la estructura que lo conecta. El glosario del dominio, las decisiones y los requisitos se mantienen en un lugar propio, con identificadores estables, y los documentos los referencian en vez de copiarlos. Así, cuando cambia una definición, cambia una sola vez y todos los documentos que la mencionan quedan al día.</p>
+<p>La segunda práctica es vigilar la integridad: revisar periódicamente referencias que apuntan a secciones que ya no existen o que cambiaron de sentido. Herramientas de documentación como código, enlaces por identificador y revisiones en cada cambio ayudan a que esa estructura no se degrade con el tiempo.</p>
+
+<h2>Ecos <em>actuales</em></h2>
+<p>La idea de enlaces fuera del documento reapareció en la especificación XLink del W3C y en las anotaciones web abiertas, y hoy se discuten flujos de enlazado semántico con embeddings para sitios grandes, además de todo el campo del entity linking en procesamiento de lenguaje.</p>
+
+<h2>Lo que nos <em>llevamos</em></h2>
+<p>Quien construye productos digitales suele tratar las relaciones entre piezas de información como un detalle de presentación. Microcosm recuerda que son conocimiento en sí mismo: decidir qué se conecta con qué, para qué audiencia y con qué razón es trabajo de diseño, y merece su propio lugar, su propio dueño y su propio mantenimiento.</p>
+<p>La otra lección es la honestidad sobre el costo. Separar tiene ventajas enormes de escala y de reutilización, pero exige cuidar la coherencia entre las partes. Un buen diseño no esconde ese precio: lo nombra desde el principio y construye los controles para pagarlo.</p>
+
+<div class="faq">
+<h2>Preguntas frecuentes</h2>
+<h3>¿Quién creó Microcosm?</h3>
+<p>Microcosm fue creado en la Universidad de Southampton por un equipo que incluía a Andrew Fountain, Wendy Hall, Ian Heath y Hugh Davis, desde 1989. El primer artículo sobre Microcosm se presentó en ECHT'90, en París, en noviembre de 1990.</p>
+<h3>¿Por qué Microcosm guardaba los enlaces fuera de los documentos?</h3>
+<p>Microcosm separaba enlaces y documentos para poder enlazar material de solo lectura y de aplicaciones de terceros sin modificarlo. Esa separación también permitía activar distintas bases de enlaces para distintos lectores sobre el mismo contenido.</p>
+<h3>¿Qué relación tiene Microcosm con la World Wide Web?</h3>
+<p>El equipo de Microcosm adaptó su servicio de enlaces a la World Wide Web a mediados de los noventa, según un artículo presentado en la primera conferencia WWW de 1994. La web adoptó finalmente enlaces incrustados en HTML, y el modelo de enlaces externos de Microcosm quedó como referencia del hipertexto abierto.</p>
+</div>
+
+<h2>Para leer <em>más</em></h2>
+<p>Wendy Hall, Hugh Davis y Gerard Hutchings, <em>Rethinking Hypermedia: The Microcosm Approach</em> (Kluwer, 1996).<br>Hugh C. Davis, «Data Integrity Problems in an Open Hypermedia Link Service», tesis doctoral, Universidad de Southampton (1995).</p>
+
+<h2>Fuentes</h2>
+<p class="log">
+<a href="https://eprints.soton.ac.uk/id/eprint/254308">A. Fountain, W. Hall, I. Heath y H. Davis, «Microcosm: An Open Model for Hypermedia with Dynamic Linking», ECHT'90, Universidad de Southampton (1990)</a><br>
+<a href="https://eprints.soton.ac.uk/250784/4/index.html">W. Hall, I. Heath, G. Hill, H. Davis y R. Wilkins, «The Design and Implementation of an Open Hypermedia System», CSTR 92-19, Universidad de Southampton (1992)</a><br>
+<a href="https://archives.iw3c2.org/www1/PdfWWW94/microcosm.pdf">L. Carr, W. Hall, H. Davis y R. Hollom, «The Microcosm Link Service and its Application to the World Wide Web», WWW94, IW3C2 (1994)</a><br>
+<a href="https://eprints.soton.ac.uk/256597/1/hcd_PHD.pdf">H. C. Davis, «Data Integrity Problems in an Open Hypermedia Link Service», Universidad de Southampton (1995)</a><br>
+<a href="https://eprints.soton.ac.uk/259196/1/hcdsawCALT2001-final.pdf">H. C. Davis et al., artículo CALT, Universidad de Southampton (2001)</a>
+</p>
+</div></section>
+<footer><div class="w">Want it. Analyze it. Build it<b>.</b> · Wantalyze Lab Notes · Serie Biblioteca Vintage 055</div></footer>
+</body>
+</html>

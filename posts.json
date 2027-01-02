@@ -1,5 +1,13 @@
 [
   {
+    "numero": "055",
+    "titulo": "El enlace afuera",
+    "slug": "el-enlace-afuera",
+    "ruta": "posts/055-el-enlace-afuera/",
+    "miniatura": "posts/055-el-enlace-afuera/miniatura.png",
+    "fecha": "2027-01-02"
+  },
+  {
     "numero": "054",
     "titulo": "La red que crece al confundirse",
     "slug": "la-red-que-crece-al-confundirse",
